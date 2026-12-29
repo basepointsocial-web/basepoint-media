@@ -25,7 +25,7 @@ jobs:
           git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'stories/*.json' > changed.txt 2>/dev/null || ls stories/*.json > changed.txt
           while read -r s; do
             n=$(basename "$s" .json)
-            python make_short.py "$s" 2>&1 | tee "output/$n.log" || true
+            python make_short.py "$s" < /dev/null 2>&1 | tee "output/$n.log" || true
           done < changed.txt
       - name: Publish to the storyforge-output branch (keeps the 12 newest videos)
         run: |
