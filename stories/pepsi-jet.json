@@ -1,0 +1,94 @@
+{
+ "voice": {
+  "am_michael": 65,
+  "am_fenrir": 35
+ },
+ "speed": 1.08,
+ "accent": "#4FC3FF",
+ "font": "Anton",
+ "min_seconds": 33,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Leonard_v._Pepsico,_Inc.",
+  "https://www.cbsnews.com/news/1996-man-sues-pepsi-for-not-giving-him-a-harrier-jet"
+ ],
+ "lines": [
+  {
+   "say": "Pepsi offered a fighter jet. A student tried to claim it.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/243936.mp4",
+   "from": 0,
+   "focus": 0.5
+  },
+  {
+   "say": "In the nineties, you could trade Pepsi points for prizes.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/81171.mp4",
+   "from": 8,
+   "focus": 0.5
+  },
+  {
+   "say": "And one TV ad showed a Harrier jet. For seven million points.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/342347.mp4",
+   "from": 3,
+   "focus": 0.5,
+   "big": "7,000,000"
+  },
+  {
+   "say": "It was a joke. But he read the fine print.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/88738.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "You could just buy points. Ten cents each.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/20122.mp4",
+   "from": 3,
+   "focus": 0.5,
+   "big": "10\u00a2"
+  },
+  {
+   "say": "So the jet cost seven hundred thousand dollars. It was worth over twenty million.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/172891.mp4",
+   "from": 0,
+   "focus": 0.6,
+   "big": "$700,000"
+  },
+  {
+   "say": "He found investors, and mailed Pepsi a check.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/131992.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "Pepsi said no. So it went to court.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/1985.mp4",
+   "from": 2,
+   "focus": 0.5
+  },
+  {
+   "say": "The judge ruled that no reasonable person would believe the ad.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/17257.mp4",
+   "from": 0,
+   "focus": 0.5,
+   "pause": 0.35
+  },
+  {
+   "say": "Pepsi ran the commercial again, with one change.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/2141.mp4",
+   "from": 3,
+   "focus": 0.5
+  },
+  {
+   "say": "The jet now cost seven hundred million points.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/244334.mp4",
+   "from": 4,
+   "focus": 0.5,
+   "big": "700,000,000"
+  },
+  {
+   "say": "Just in case another student was watching.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/342347.mp4",
+   "from": 22,
+   "focus": 0.5,
+   "pause": 0.5
+  }
+ ]
+}

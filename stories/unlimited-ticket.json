@@ -1,0 +1,96 @@
+{
+ "voice": {
+  "am_michael": 65,
+  "am_fenrir": 35
+ },
+ "speed": 1.08,
+ "accent": "#FF8A5C",
+ "font": "Archivo Black",
+ "min_seconds": 33,
+ "sources": [
+  "https://en.wikipedia.org/wiki/AAirpass",
+  "https://www.npr.org/transcripts/152286127",
+  "https://www.inc.com/betsy-mikel/mark-cuban-says-this-is-one-of-best-purchases-hes-made-in-his-life.html"
+ ],
+ "lines": [
+  {
+   "say": "An airline sold unlimited first class. For life.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/995.mp4",
+   "from": 2,
+   "focus": 0.5,
+   "big": "FOR LIFE"
+  },
+  {
+   "say": "It was nineteen eighty-one, and American Airlines needed cash.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/30876.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "The price? Two hundred fifty thousand dollars. Once.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/20857.mp4",
+   "from": 11,
+   "focus": 0.4,
+   "big": "$250,000"
+  },
+  {
+   "say": "After that, any flight, anywhere, forever.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/205505.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "Only a few dozen people ever bought one.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/1383.mp4",
+   "from": 0,
+   "focus": 0.5
+  },
+  {
+   "say": "And one of them took over ten thousand flights.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/30870.mp4",
+   "from": 3,
+   "focus": 0.5,
+   "big": "10,000"
+  },
+  {
+   "say": "He flew to New York about a thousand times.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/26115.mp4",
+   "from": 0,
+   "focus": 0.5
+  },
+  {
+   "say": "The airline said one passenger was costing it a million dollars.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/376105.mp4",
+   "from": 1,
+   "focus": 0.5,
+   "big": "$1 MILLION"
+  },
+  {
+   "say": "So it started investigating its best customers.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/339863.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "And in two thousand eight, his pass was cancelled.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/29806.mp4",
+   "from": 2,
+   "focus": 0.5,
+   "big": "CANCELLED",
+   "pause": 0.4
+  },
+  {
+   "say": "He sued. He never got it back.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/198890.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "Unlimited, for life. Until somebody actually used it.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/164900.mp4",
+   "from": 2,
+   "focus": 0.5,
+   "pause": 0.5
+  }
+ ]
+}

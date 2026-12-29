@@ -1,0 +1,100 @@
+{
+ "voice": {
+  "am_michael": 65,
+  "am_fenrir": 35
+ },
+ "speed": 1.08,
+ "accent": "#FFD23F",
+ "font": "Anton",
+ "min_seconds": 33,
+ "sources": [
+  "https://www.npr.org/transcripts/659988605",
+  "https://thehustle.co/the-man-who-won-the-lottery-14-times-part-1"
+ ],
+ "lines": [
+  {
+   "say": "This man won the lottery fourteen times.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/101953.mp4",
+   "from": 1,
+   "focus": 0.5,
+   "big": "14 TIMES"
+  },
+  {
+   "say": "He didn't cheat. He did the math.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/159050.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "Every lottery has a fixed number of combinations.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/161739.mp4",
+   "from": 3,
+   "focus": 0.5
+  },
+  {
+   "say": "So he waited for jackpots worth more than buying every single ticket.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/174006.mp4",
+   "from": 1,
+   "focus": 0.55
+  },
+  {
+   "say": "Then he found investors, and bought them.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/46284.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "It worked in Australia, again and again.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/18152.mp4",
+   "from": 3,
+   "focus": 0.5
+  },
+  {
+   "say": "Then he spotted Virginia. Only seven million combinations, at a dollar each.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/80314.mp4",
+   "from": 1,
+   "focus": 0.5,
+   "big": "7 MILLION"
+  },
+  {
+   "say": "In nineteen ninety-two, the jackpot hit twenty-seven million.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/153460.mp4",
+   "from": 0,
+   "focus": 0.4,
+   "big": "$27 MILLION"
+  },
+  {
+   "say": "His team had just days to buy millions of tickets.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/21117.mp4",
+   "from": 0,
+   "focus": 0.45
+  },
+  {
+   "say": "They ran out of time. Some numbers were never bought.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/21222.mp4",
+   "from": 5,
+   "focus": 0.5,
+   "pause": 0.45
+  },
+  {
+   "say": "They won anyway.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/187509.mp4",
+   "from": 0,
+   "focus": 0.5,
+   "pause": 0.4
+  },
+  {
+   "say": "Lotteries changed the rules, so nobody could do it again.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/198901.mp4",
+   "from": 2,
+   "focus": 0.5
+  },
+  {
+   "say": "But by then, he had already won fourteen times.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/101953.mp4",
+   "from": 6,
+   "focus": 0.5,
+   "pause": 0.5
+  }
+ ]
+}

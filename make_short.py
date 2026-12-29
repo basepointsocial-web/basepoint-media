@@ -141,6 +141,7 @@ def clean(s): return s.replace("{", "(").replace("}", ")").replace("\n", " ")
 
 def captions(story, path):
     accent, font = ass_colour(story.get("accent", "#FFD23F")), story.get("font", "Anton")
+    wide = {"Archivo Black": 0.62}.get(font, 1.0)      # wider letters need a smaller size
     out = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -150,7 +151,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,{font},118,&H00FFFFFF,&H00FFFFFF,&H00141414,&H80000000,0,0,0,0,100,100,1,0,1,7,3,2,90,150,520,1
+Style: Cap,{font},{round(118*(0.5+wide/2))},&H00FFFFFF,&H00FFFFFF,&H00141414,&H80000000,0,0,0,0,100,100,1,0,1,7,3,2,90,150,520,1
 Style: Big,{font},300,{accent},{accent},&H00141414,&H80000000,0,0,0,0,100,100,0,0,1,11,5,8,70,70,400,1
 
 [Events]
@@ -174,7 +175,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 out += f"Dialogue: 0,{ts(edges[j])},{ts(end)},Cap,,0,0,0,,{txt}\n"
         if ln.get("big"):
             pop = r"{\fscx70\fscy70\t(0,120,\fscx106\fscy106)\t(120,200,\fscx100\fscy100)}"
-            size = min(300, int(2250 / max(1, len(ln["big"]))))
+            size = int(min(300, 2250 / max(1, len(ln["big"]))) * wide)
             out += f"Dialogue: 1,{ts(ln['start']+.1)},{ts(ln['end'])},Big,,0,0,0,,{pop}{{\\fs{size}}}{clean(ln['big'])}\n"
     path.write_text(out, encoding="utf-8")
 
@@ -188,7 +189,7 @@ def main():
     if a.voice_only: return print("Listen:", work / "voice.wav")
     print("2/4 Footage"); gather(story, work)
     problems = [x for x in (check_moves(ln, i) for i, ln in enumerate(story["lines"])) if x]
-    if total < 61: problems.append(f"only {total:.1f}s long; TikTok pays from 60s")
+    if total < story.get("min_seconds", 61): problems.append(f"only {total:.1f}s long")
     print("3/4 Cutting clips"); listing = ""
     for i, ln in enumerate(story["lines"]):
         cut(ln, i, work / f"s{i:02d}.mp4"); listing += f"file 's{i:02d}.mp4'\n"
@@ -196,7 +197,7 @@ def main():
     print("4/4 Captions and sound"); rel = f"output/{name}"
     run(["-f", "concat", "-i", f"{rel}/list.txt", "-i", f"{rel}/voice.wav",
          "-vf", f"ass={rel}/captions.ass:fontsdir=fonts", "-af", "loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000",
-         "-c:v", "libx264", "-preset", "medium", "-crf", 20, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
+         "-c:v", "libx264", "-preset", "medium", "-crf", 23, "-maxrate", "6M", "-bufsize", "12M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
          "-movflags", "+faststart", "-shortest", f"output/{name}.mp4"])
     n = len(story["lines"]); final = f"output/{name}.mp4"; times = [(l["start"] + min(1.2, (l["end"] - l["start"]) * .6)) for l in story["lines"]]
     pick = "+".join(f"eq(n\\,{int(t*FPS)})" for t in times); rows = -(-n // 6)

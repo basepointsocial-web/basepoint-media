@@ -1,0 +1,101 @@
+{
+ "voice": {
+  "am_michael": 65,
+  "am_fenrir": 35
+ },
+ "speed": 1.08,
+ "accent": "#7CE38B",
+ "font": "Archivo Black",
+ "min_seconds": 33,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gregor_MacGregor",
+  "https://www.history.com/articles/the-con-man-who-invented-his-own-country"
+ ],
+ "lines": [
+  {
+   "say": "This man sold land in a country that didn't exist.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/111280.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "In the eighteen twenties, a Scottish soldier came home with a title.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/115543.mp4",
+   "from": 6,
+   "focus": 0.5
+  },
+  {
+   "say": "He said he was the prince of a place called Poyais.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/45085.mp4",
+   "from": 8,
+   "focus": 0.5,
+   "big": "POYAIS",
+   "speak": "He said he was the prince of a place called Poy ice."
+  },
+  {
+   "say": "Rich soil. Friendly people. Clean rivers.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/132204.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "There was a guidebook. There was even money.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/327876.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "A hundred acres cost just eleven pounds.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/107242.mp4",
+   "from": 0,
+   "focus": 0.5,
+   "big": "\u00a311"
+  },
+  {
+   "say": "So about two hundred fifty people sailed there.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/200245.mp4",
+   "from": 2,
+   "focus": 0.5,
+   "big": "250 PEOPLE"
+  },
+  {
+   "say": "They found jungle.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/146460.mp4",
+   "from": 2,
+   "focus": 0.5,
+   "pause": 0.5
+  },
+  {
+   "say": "No town. No farms. No country.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/86173.mp4",
+   "from": 3,
+   "focus": 0.5
+  },
+  {
+   "say": "More than half of them died.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/67047.mp4",
+   "from": 5,
+   "focus": 0.5,
+   "pause": 0.45
+  },
+  {
+   "say": "And him? He moved to Paris, and tried it again.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/282814.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "He was never convicted.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/54904.mp4",
+   "from": 2,
+   "focus": 0.5
+  },
+  {
+   "say": "All for a country that only existed on paper.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/106885.mp4",
+   "from": 6,
+   "focus": 0.5,
+   "pause": 0.5
+  }
+ ]
+}
