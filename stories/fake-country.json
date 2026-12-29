@@ -3,7 +3,7 @@
   "am_michael": 65,
   "am_fenrir": 35
  },
- "speed": 1.08,
+ "speed": 1.05,
  "accent": "#7CE38B",
  "font": "Archivo Black",
  "min_seconds": 33,
@@ -14,8 +14,8 @@
  "lines": [
   {
    "say": "This man sold land in a country that didn't exist.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/111280.mp4",
-   "from": 1,
+   "url": "https://storage.orshot.com/stock/pixabay/video/106885.mp4",
+   "from": 8,
    "focus": 0.5
   },
   {
@@ -63,7 +63,7 @@
    "url": "https://storage.orshot.com/stock/pixabay/video/146460.mp4",
    "from": 2,
    "focus": 0.5,
-   "pause": 0.5
+   "pause": 0.7
   },
   {
    "say": "No town. No farms. No country.",
@@ -93,10 +93,10 @@
   {
    "say": "All for a country that only existed on paper.",
    "url": "https://storage.orshot.com/stock/pixabay/video/106885.mp4",
-   "from": 6,
+   "from": 44,
    "focus": 0.5,
-   "pause": 0.5
+   "pause": 0.7
   }
  ],
- "build": 2
+ "build": 3
 }

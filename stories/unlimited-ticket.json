@@ -43,7 +43,7 @@
    "say": "Only a few dozen people ever bought one.",
    "url": "https://storage.orshot.com/stock/pixabay/video/1383.mp4",
    "from": 0,
-   "focus": 0.5
+   "focus": 0.25
   },
   {
    "say": "And one of them took over ten thousand flights.",
@@ -67,8 +67,8 @@
   },
   {
    "say": "So it started investigating its best customers.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/339863.mp4",
-   "from": 1,
+   "url": "https://storage.orshot.com/stock/pixabay/video/30875.mp4",
+   "from": 4,
    "focus": 0.5
   },
   {
@@ -87,11 +87,11 @@
   },
   {
    "say": "Unlimited, for life. Until somebody actually used it.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/164900.mp4",
-   "from": 2,
+   "url": "https://storage.orshot.com/stock/pixabay/video/264862.mp4",
+   "from": 1,
    "focus": 0.5,
    "pause": 0.5
   }
  ],
- "build": 2
+ "build": 3
 }

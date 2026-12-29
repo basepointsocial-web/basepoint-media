@@ -16,7 +16,7 @@
    "say": "An army fought birds. The birds won.",
    "url": "https://storage.orshot.com/stock/pixabay/video/176204.mp4",
    "from": 0,
-   "focus": 0.5
+   "focus": 0.38
   },
   {
    "say": "Australia, nineteen thirty-two. Twenty thousand emus were wrecking the wheat.",
@@ -28,28 +28,28 @@
   {
    "say": "Farmers begged for help. So the government sent soldiers.",
    "url": "https://storage.orshot.com/stock/pixabay/video/43185.mp4",
-   "from": 2,
+   "from": 12,
    "focus": 0.5
   },
   {
    "say": "Two machine guns. Ten thousand bullets.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/166657.mp4",
-   "from": 1,
-   "focus": 0.5,
+   "url": "https://storage.orshot.com/stock/pixabay/video/46876.mp4",
+   "from": 2,
+   "focus": 0.42,
    "big": "10,000 BULLETS"
   },
   {
    "say": "How hard could it be?",
    "url": "https://storage.orshot.com/stock/pixabay/video/233276.mp4",
-   "from": 1,
-   "focus": 0.5,
+   "from": 0,
+   "focus": 0.86,
    "pause": 0.5
   },
   {
    "say": "The emus scattered in every direction.",
    "url": "https://storage.orshot.com/stock/pixabay/video/146078.mp4",
-   "from": 1,
-   "focus": 0.5
+   "from": 0,
+   "focus": 0.58
   },
   {
    "say": "At close range, a gun jammed. The birds walked off.",
@@ -72,15 +72,15 @@
   },
   {
    "say": "Then it came back, and tried again.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/50990.mp4",
+   "url": "https://storage.orshot.com/stock/pixabay/video/123180.mp4",
    "from": 2,
    "focus": 0.5
   },
   {
    "say": "Final count? Nine hundred eighty-six, out of twenty thousand.",
    "url": "https://storage.orshot.com/stock/pixabay/video/28986.mp4",
-   "from": 3,
-   "focus": 0.5,
+   "from": 1,
+   "focus": 0.12,
    "big": "986"
   },
   {
@@ -90,5 +90,6 @@
    "focus": 0.5,
    "pause": 0.6
   }
- ]
+ ],
+ "build": 3
 }

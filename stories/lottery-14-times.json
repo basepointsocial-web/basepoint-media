@@ -65,15 +65,15 @@
   },
   {
    "say": "His team had just days to buy millions of tickets.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/21117.mp4",
-   "from": 0,
-   "focus": 0.45
+   "url": "https://storage.orshot.com/stock/pixabay/video/292751.mp4",
+   "from": 2,
+   "focus": 0.35
   },
   {
    "say": "They ran out of time. Some numbers were never bought.",
    "url": "https://storage.orshot.com/stock/pixabay/video/21222.mp4",
    "from": 5,
-   "focus": 0.5,
+   "focus": 0.85,
    "pause": 0.45
   },
   {
@@ -97,5 +97,5 @@
    "pause": 0.5
   }
  ],
- "build": 2
+ "build": 3
 }

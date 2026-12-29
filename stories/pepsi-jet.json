@@ -15,8 +15,8 @@
   {
    "say": "Pepsi offered a fighter jet. A student tried to claim it.",
    "url": "https://storage.orshot.com/stock/pixabay/video/243936.mp4",
-   "from": 0,
-   "focus": 0.5
+   "from": 0.6,
+   "focus": 0.72
   },
   {
    "say": "In the nineties, you could trade Pepsi points for prizes.",
@@ -53,8 +53,8 @@
   },
   {
    "say": "He found investors, and mailed Pepsi a check.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/131992.mp4",
-   "from": 1,
+   "url": "https://storage.orshot.com/stock/pixabay/video/198901.mp4",
+   "from": 5,
    "focus": 0.5
   },
   {
@@ -79,7 +79,7 @@
   {
    "say": "The jet now cost seven hundred million points.",
    "url": "https://storage.orshot.com/stock/pixabay/video/244334.mp4",
-   "from": 4,
+   "from": 20,
    "focus": 0.5,
    "big": "700,000,000"
   },
@@ -91,5 +91,5 @@
    "pause": 0.5
   }
  ],
- "build": 2
+ "build": 3
 }
