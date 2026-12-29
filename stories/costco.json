@@ -1,0 +1,138 @@
+{
+ "voice": {
+  "am_michael": 65,
+  "am_fenrir": 35
+ },
+ "speed": 0.92,
+ "accent": "#FFD23F",
+ "lines": [
+  {
+   "say": "Costco barely makes money on the stuff it sells you.",
+   "footage": "supermarket aisle shopping cart",
+   "url": "https://storage.orshot.com/stock/pixabay/video/47601.mp4",
+   "from": 4,
+   "focus": 0.5
+  },
+  {
+   "say": "Say you spend a hundred dollars there.",
+   "footage": "counting hundred dollar bills",
+   "big": "$100",
+   "url": "https://storage.orshot.com/stock/pixabay/video/20857.mp4",
+   "from": 11,
+   "focus": 0.4
+  },
+  {
+   "say": "About eighty-nine of it goes straight to buying the products.",
+   "footage": "warehouse pallets boxes",
+   "big": "-$89",
+   "url": "https://storage.orshot.com/stock/pixabay/video/197209.mp4",
+   "from": 2,
+   "focus": 0.38
+  },
+  {
+   "say": "Another nine or so covers workers, rent, and running the stores.",
+   "footage": "cashier supermarket checkout",
+   "big": "-$9",
+   "url": "https://storage.orshot.com/stock/pixabay/video/292751.mp4",
+   "from": 1,
+   "focus": 0.3
+  },
+  {
+   "say": "What's left? About a dollar eighty.",
+   "footage": "coins in hand",
+   "big": "$1.80",
+   "pause": 0.45,
+   "url": "https://storage.orshot.com/stock/pixabay/video/172893.mp4",
+   "from": 1,
+   "focus": 0.78
+  },
+  {
+   "say": "So how did it make five billion dollars in about half a year?",
+   "footage": "stacks of cash money",
+   "big": "$5 BILLION",
+   "url": "https://storage.orshot.com/stock/pixabay/video/50628.mp4",
+   "from": 1,
+   "focus": 0.52
+  },
+  {
+   "say": "Look at the card in your wallet.",
+   "footage": "taking card out of wallet",
+   "pause": 0.4,
+   "url": "https://storage.orshot.com/stock/pixabay/video/269529.mp4",
+   "from": 1,
+   "focus": 0.42
+  },
+  {
+   "say": "In those same twenty-four weeks, membership fees brought in almost two point seven billion.",
+   "footage": "card payment terminal",
+   "big": "$2.7B",
+   "url": "https://storage.orshot.com/stock/pixabay/video/3630.mp4",
+   "from": 8,
+   "focus": 0.5
+  },
+  {
+   "say": "Selling everything else? Two point four.",
+   "footage": "full shopping cart groceries",
+   "big": "$2.4B",
+   "pause": 0.4,
+   "url": "https://storage.orshot.com/stock/pixabay/video/159164.mp4",
+   "from": 1,
+   "focus": 0.33
+  },
+  {
+   "say": "The card beat the entire store.",
+   "footage": "large warehouse interior",
+   "pause": 0.4,
+   "url": "https://storage.orshot.com/stock/pixabay/video/31960.mp4",
+   "from": 3,
+   "focus": 0.5
+  },
+  {
+   "say": "Here's the wild part. One basic sixty-five dollar membership earns about as much as thirty-six hundred dollars of shopping.",
+   "footage": "woman shopping supermarket trolley",
+   "big": "$65 = $3,600",
+   "url": "https://storage.orshot.com/stock/pixabay/video/20910.mp4",
+   "from": 1,
+   "focus": 0.45
+  },
+  {
+   "say": "And more than eighty million people pay for a membership.",
+   "footage": "crowd walking city",
+   "big": "80 MILLION",
+   "url": "https://storage.orshot.com/stock/pixabay/video/36510.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "That's how you can afford to sell a hot dog and a soda for a dollar fifty.",
+   "footage": "hot dog mustard",
+   "big": "$1.50",
+   "url": "https://storage.orshot.com/stock/pixabay/video/291631.mp4",
+   "from": 0,
+   "focus": 0.5
+  },
+  {
+   "say": "Cheap prices aren't the business. They're the reason you renew.",
+   "footage": "supermarket shelves price",
+   "pause": 0.4,
+   "url": "https://storage.orshot.com/stock/pixabay/video/50622.mp4",
+   "from": 2,
+   "focus": 0.4
+  },
+  {
+   "say": "So next time you walk out with a cart full of things you didn't plan on, remember.",
+   "footage": "pushing shopping cart parking lot",
+   "url": "https://storage.orshot.com/stock/pixabay/video/47600.mp4",
+   "from": 20,
+   "focus": 0.5
+  },
+  {
+   "say": "Costco already got paid at the door.",
+   "footage": "automatic doors store entrance",
+   "pause": 0.5,
+   "url": "https://storage.orshot.com/stock/pixabay/video/1735.mp4",
+   "from": 2,
+   "focus": 0.5
+  }
+ ]
+}
