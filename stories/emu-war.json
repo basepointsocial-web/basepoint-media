@@ -34,8 +34,8 @@
   {
    "say": "Two machine guns. Ten thousand bullets.",
    "url": "https://storage.orshot.com/stock/pixabay/video/46876.mp4",
-   "from": 2,
-   "focus": 0.42,
+   "from": 12,
+   "focus": 0.5,
    "big": "10,000 BULLETS"
   },
   {
@@ -91,5 +91,5 @@
    "pause": 0.6
   }
  ],
- "build": 3
+ "build": 4
 }
