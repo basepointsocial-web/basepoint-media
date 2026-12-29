@@ -2,7 +2,7 @@
 
 - Every Wednesday and Friday, plus the second Sunday of each month.
 - YouTube Shorts 4:00 PM and TikTok 6:00 PM, America/Phoenix (6 PM and 8 PM Eastern). Two separate Metricool posts per video.
-- 35-45 seconds. AI-generated label on for both.
+- New videos run 62-75 seconds, because TikTok pays only over one minute. AI-generated label on for both.
 - 10 videos a month at most: the free Metricool plan allows 20 posts and each network counts.
 
 ## What makes a good one
@@ -28,4 +28,4 @@
 - Timothy Dexter selling coal to Newcastle
 - Sealand, the country on a sea fort
 - The Boston molasses flood
-- Costco's hot dog price (remake of the test video at 35-45 seconds)
+- Costco's hot dog price (new version of the test video)
