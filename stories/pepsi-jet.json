@@ -6,7 +6,7 @@
   "am_michael": 65,
   "am_fenrir": 35
  },
- "speed": 1.1,
+ "speed": 1.06,
  "accent": "#F2C230",
  "font": "Anton",
  "mood": "case",
@@ -133,5 +133,6 @@
    "from": 22,
    "focus": 0.5
   }
- ]
+ ],
+ "build": 5
 }

@@ -36,6 +36,7 @@ jobs:
         with: { path: models, key: kokoro-v1.0-full }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt && cd studio && npm ci --no-audit --no-fund
       - run: mkdir -p output && set -o pipefail && python make_short.py "stories/${{ matrix.story }}.json" 2>&1 | tee "output/${{ matrix.story }}.log"
+      - run: pip install -q faster-whisper && python studio/listen.py "${{ matrix.story }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "${{ matrix.story }}", path: "output/${{ matrix.story }}.*", retention-days: 3 }

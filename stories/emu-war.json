@@ -6,7 +6,7 @@
   "am_michael": 65,
   "am_fenrir": 35
  },
- "speed": 1.1,
+ "speed": 1.01,
  "accent": "#FF9F43",
  "font": "Anton",
  "mood": "case",
@@ -79,9 +79,9 @@
   },
   {
    "say": "The soldiers found a big group and opened fire. The emus scattered in every direction.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/146078.mp4",
-   "from": 0,
-   "focus": 0.58
+   "url": "https://storage.orshot.com/stock/pixabay/video/224944.mp4",
+   "from": 10,
+   "focus": 0.5
   },
   {
    "say": "So they tried an ambush. The gun jammed. The birds walked off.",
@@ -146,5 +146,6 @@
    "from": 18,
    "focus": 0.5
   }
- ]
+ ],
+ "build": 5
 }

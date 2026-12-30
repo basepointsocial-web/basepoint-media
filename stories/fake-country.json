@@ -6,7 +6,7 @@
   "am_michael": 65,
   "am_fenrir": 35
  },
- "speed": 1.1,
+ "speed": 1.0,
  "accent": "#FF6B5E",
  "font": "Anton",
  "mood": "case",
@@ -18,9 +18,32 @@
  "lines": [
   {
    "say": "This man sold land in a country that didn't exist. And people moved there.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/106885.mp4",
-   "from": 8,
-   "focus": 0.5
+   "paper": {
+    "type": "map",
+    "center": [
+     [
+      -80,
+      20
+     ],
+     [
+      -84.2,
+      14.6
+     ]
+    ],
+    "zoom": [
+     900,
+     3000
+    ],
+    "pins": [
+     [
+      -84.6,
+      15.4,
+      "NOT A COUNTRY",
+      0.2,
+      1
+     ]
+    ]
+   }
   },
   {
    "say": "In the eighteen twenties, a Scottish soldier named Gregor MacGregor came home with a title.",
@@ -86,9 +109,19 @@
   },
   {
    "say": "He gave them paper, and they trusted the paper.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/106885.mp4",
-   "from": 30,
-   "focus": 0.5
+   "paper": {
+    "type": "doc",
+    "title": "POYAIS MONEY",
+    "lines": [
+     "Bank of Poyais",
+     "Good for:",
+     "absolutely nothing"
+    ],
+    "mark": 2,
+    "gap": 165,
+    "stamp": "WORTHLESS",
+    "bg": "#3a2430"
+   }
   },
   {
    "say": "So about two hundred and fifty people sailed.",
@@ -189,9 +222,10 @@
   },
   {
    "say": "In a country that didn't exist.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/106885.mp4",
-   "from": 44,
+   "url": "https://storage.orshot.com/stock/pixabay/video/146460.mp4",
+   "from": 7,
    "focus": 0.5
   }
- ]
+ ],
+ "build": 5
 }

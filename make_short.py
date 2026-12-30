@@ -175,7 +175,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,{font},{round(118*(0.5+wide/2))},&H00FFFFFF,&H00FFFFFF,&H00141414,&H80000000,0,0,0,0,100,100,1,0,1,7,3,2,90,150,520,1
+Style: Cap,{font},{round(130*(0.5+wide/2))},&H00FFFFFF,&H00FFFFFF,&H00141414,&H80000000,0,0,0,0,100,100,1,0,1,7,3,2,90,150,520,1
 Style: Big,{font},300,{accent},{accent},&H00141414,&H80000000,0,0,0,0,100,100,0,0,1,11,5,8,70,70,400,1
 
 [Events]
