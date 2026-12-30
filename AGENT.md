@@ -28,13 +28,23 @@ This branch is separate from Basepoint Social. Never change `main`, never post t
 - Use the times in `PLAN.md`. Add the video to `DONE.md` with date, links and sources, then push.
 - Before writing new ones, check how the last posts did and lean toward what worked.
 
-## Each scheduled run
-1. Read `STATUS.md`. If it does not say `APPROVED`, stop. Only the owner's own words in a chat can approve; never change that line yourself.
-2. Read the Metricool planner for the next 10 days and the posts already published this month. Work out which slots in `PLAN.md` for the next 3 days are empty.
-3. Fill each empty slot with one video: the next `checked` video in `LIBRARY.md`. If none is checked, make one first. Never schedule the same video twice.
-4. Check the mp4 link opens before scheduling, and read the planner afterwards to confirm both networks are there.
-5. Update `DONE.md`, commit and push. Report in two or three lines: what was scheduled, when, and anything that failed.
-If a tool is missing, or a post failed, say so plainly. Never swap in a paid tool.
+## Night session (three nights a week)
+1. Read `STATUS.md`. Posting needs it to say APPROVED. Only the owner can approve; never change that yourself. Without it, do steps 2 to 5 and 8 only.
+2. **Results:** read Metricool analytics for brand 9408620. TikTok videos: TKPO02, 05, 06, 07, 08, 09, 10, 11, 13, 15, 16, 03. YouTube videos: YTVV02, 17, 06, 07, 08, 09, 11, 12, 05. Accounts: TKEV07, TKEV08, YTEV01, YTEV05. Write the numbers to `RESULTS.md` with the date. Never guess a number; an empty value means not available.
+3. **Ledger:** read the planner (`getScheduledPosts`) and the published videos, then update the ledger in `LIBRARY.md`. Published plus scheduled must never pass 20 in a calendar month, and each network counts as one.
+4. **Trends:** do the trend check. Put useful findings in `KNOWLEDGE.md` with date and source.
+5. **Make:** keep at least 6 checked videos waiting. Make up to 3 a night. A video becomes `checked` only when its report has no problems, `voice_match` is 0.85 or more, `heard_differently` shows no wrong names or numbers, and the contact sheet looks right.
+6. **Schedule (only if approved):** fill the empty slots of the next 8 days with checked videos, best first. One Metricool post per network (see "Posting"). Read the planner afterwards: a post counts as scheduled only if it shows there.
+7. **Check the last posts (only if approved):** if a planned post is past its time, confirm it was published. If it failed, find out why, fix it and use the next free slot. Never post the same video twice on one network.
+8. Commit and push. Never add files over 5 MB to this branch.
+
+## Weekly report (Sunday evening)
+Short and facts only. Compare with last week in `RESULTS.md`. Say "not available" where a number is missing.
+
+## Deciding what to change
+- Judge a video seven days after posting, against our own median, on watch time, completion, shares and followers gained, not only views.
+- One change at a time: hook, length, format or look. Log it in `KNOWLEDGE.md` as an experiment with what we expected and what happened.
+- Three in a row under our median: change that format. One at three times the median: make two more like it, with new stories.
 
 ## Money and platform rules (checked 2026-12-29; check again in the first run of each month)
 - Length: a mix, as above. TikTok pays nothing before the account is accepted, so short videos are for growth.
@@ -71,5 +81,4 @@ A line has `url` (stock clip), `paper` or `town`. A list of shots splits the lin
 ## The library: 20 posts a month
 One month = 10 videos = 20 posts (each video on YouTube and TikTok). `LIBRARY.md` holds one table per month: date, video, series, length, title, caption, state (idea, made, checked, scheduled, posted).
 - Half Loophole Files, half In this town. Never the same series three times in a row.
-- The library run makes videos ahead of time and marks them `made`, then `checked` once the contact sheet is good. It never posts.
-- The posting run only schedules `checked` videos from the library.
+- Only `checked` videos can be scheduled.
