@@ -1,0 +1,694 @@
+{
+ "title": "In this town, almost everybody is dead (real place)",
+ "caption": "The motto is real. #inthistown #california #truestory",
+ "series": "In this town, but real",
+ "trend": "In this town",
+ "voice": {
+  "am_puck": 70,
+  "am_michael": 30
+ },
+ "speed": 1.12,
+ "accent": "#9BE36B",
+ "font": "Archivo Black",
+ "mood": "town",
+ "min_seconds": 35,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Colma,_California",
+  "https://www.mentalfloss.com/article/644004/colma-california-where-dead-outnumber-living",
+  "https://www.aol.com/articles/why-good-alive-city-where-090313915.html",
+  "https://www.thebolditalic.com/how-the-small-town-of-colma-became-the-place-to-bury-san-franciscos-dead/"
+ ],
+ "lines": [
+  {
+   "say": "In this town, almost everybody is dead.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "graves",
+      0,
+      1,
+      {
+       "rows": 22
+      }
+     ],
+     [
+      "forest",
+      0,
+      -44,
+      {}
+     ]
+    ],
+    "people": [
+     [
+      0,
+      3.2,
+      {
+       "look": "inspector",
+       "act": "shock"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.4,
+      10
+     ],
+     "look": [
+      0,
+      1.7,
+      2
+     ],
+     "to": [
+      0,
+      8.5,
+      17
+     ],
+     "look2": [
+      0,
+      1,
+      -8
+     ]
+    }
+   }
+  },
+  {
+   "say": "Not in a scary way. In a paperwork way.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "graves",
+      0,
+      -5,
+      {}
+     ],
+     [
+      "desk",
+      0,
+      1,
+      {
+       "text": "TOWN RECORDS"
+      }
+     ]
+    ],
+    "people": [
+     [
+      0,
+      -0.2,
+      {
+       "seed": 12,
+       "act": "stamp"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.6,
+      10
+     ],
+     "look": [
+      0,
+      1.5,
+      0
+     ],
+     "to": [
+      0,
+      2.5,
+      8.8
+     ]
+    }
+   }
+  },
+  {
+   "say": "About fifteen hundred people live here. And about one and a half million are buried here.",
+   "paper": {
+    "type": "score",
+    "a": "ALIVE",
+    "av": 1500,
+    "b": "NOT ALIVE",
+    "bv": 1500000
+   }
+  },
+  {
+   "say": "That's a thousand to one.",
+   "town": {
+    "set": "dusk",
+    "props": [
+     [
+      "graves",
+      0,
+      -1,
+      {
+       "rows": 20
+      }
+     ]
+    ],
+    "people": [
+     [
+      0,
+      2.6,
+      {
+       "look": "inspector",
+       "act": "shrug"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.4,
+      8.6
+     ],
+     "look": [
+      0,
+      1.7,
+      2
+     ],
+     "to": [
+      0,
+      2.4,
+      10.4
+     ]
+    }
+   }
+  },
+  {
+   "say": "So how does a town end up like this? Blame San Francisco.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "cityline",
+      0,
+      -14,
+      {}
+     ],
+     [
+      "sign",
+      0,
+      1,
+      {
+       "text": "SAN FRANCISCO",
+       "w": 3.8,
+       "h": 1,
+       "y": 3.6
+      }
+     ]
+    ],
+    "people": [
+     [
+      -0.6,
+      3,
+      {
+       "look": "inspector",
+       "act": "point"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.8,
+      12.5
+     ],
+     "look": [
+      0,
+      2.6,
+      0
+     ],
+     "to": [
+      0,
+      2.8,
+      11
+     ]
+    }
+   }
+  },
+  {
+   "say": "The city was running out of room. And dead people don't pay rent.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "cityline",
+      0,
+      -9,
+      {
+       "h": 15
+      }
+     ],
+     [
+      "graves",
+      0,
+      1,
+      {
+       "cols": 5,
+       "rows": 4
+      }
+     ]
+    ],
+    "people": [
+     [
+      -1.15,
+      2.4,
+      {
+       "seed": 14,
+       "act": "talk",
+       "coat": "#28324a"
+      }
+     ],
+     [
+      1.15,
+      2.4,
+      {
+       "seed": 15,
+       "act": "shrug",
+       "coat": "#28324a"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      3.2,
+      14.6
+     ],
+     "look": [
+      0,
+      2.4,
+      0
+     ],
+     "to": [
+      0,
+      3,
+      12.8
+     ]
+    }
+   }
+  },
+  {
+   "say": "So it banned new burials. Then it told the old ones to leave.",
+   "paper": {
+    "type": "doc",
+    "title": "NOTICE TO THE DEAD",
+    "lines": [
+     "1. No new burials.",
+     "2. Please move out.",
+     "3. Try Colma."
+    ],
+    "mark": 1,
+    "gap": 170,
+    "stamp": "EVICTED",
+    "bg": "#2d3b36"
+   }
+  },
+  {
+   "say": "They moved about a hundred and fifty thousand bodies.",
+   "town": {
+    "set": "dusk",
+    "props": [
+     [
+      "road",
+      0,
+      0,
+      {}
+     ],
+     [
+      "car",
+      0,
+      -2,
+      {
+       "move": [
+        0,
+        9
+       ],
+       "c": "#22252b"
+      }
+     ],
+     [
+      "car",
+      0,
+      -8,
+      {
+       "move": [
+        0,
+        9
+       ],
+       "c": "#22252b"
+      }
+     ],
+     [
+      "car",
+      0,
+      -14,
+      {
+       "move": [
+        0,
+        9
+       ],
+       "c": "#22252b"
+      }
+     ],
+     [
+      "car",
+      0,
+      -20,
+      {
+       "move": [
+        0,
+        9
+       ],
+       "c": "#22252b"
+      }
+     ],
+     [
+      "graves",
+      -7,
+      0,
+      {
+       "cols": 6
+      }
+     ],
+     [
+      "graves",
+      7,
+      0,
+      {
+       "cols": 6
+      }
+     ]
+    ],
+    "people": [],
+    "cam": {
+     "from": [
+      2.6,
+      4.6,
+      15
+     ],
+     "look": [
+      0,
+      0.9,
+      -2
+     ]
+    }
+   }
+  },
+  {
+   "say": "If your family paid ten dollars, your headstone came too.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "grave",
+      -0.9,
+      0,
+      {
+       "text": "PAID"
+      }
+     ]
+    ],
+    "people": [
+     [
+      1.2,
+      0.2,
+      {
+       "seed": 17,
+       "act": "wave"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.2,
+      11
+     ],
+     "look": [
+      0.1,
+      1.5,
+      0
+     ],
+     "to": [
+      0,
+      2.1,
+      9.8
+     ]
+    }
+   }
+  },
+  {
+   "say": "If they didn't, you went in a mass grave. And the city reused the stones.",
+   "town": {
+    "set": "dusk",
+    "props": [
+     [
+      "pile",
+      0,
+      -0.6,
+      {
+       "n": 46,
+       "size": 1.25
+      }
+     ]
+    ],
+    "people": [
+     [
+      -1.1,
+      2.8,
+      {
+       "look": "inspector",
+       "act": "shock",
+       "face": 30
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.8,
+      13.4
+     ],
+     "look": [
+      0,
+      1.5,
+      0
+     ],
+     "to": [
+      0,
+      2.6,
+      11.8
+     ]
+    }
+   }
+  },
+  {
+   "say": "This is a real place. Colma, California.",
+   "paper": {
+    "type": "map",
+    "center": [
+     [
+      -119,
+      38
+     ],
+     [
+      -122.4,
+      37.4
+     ]
+    ],
+    "zoom": [
+     1500,
+     9000
+    ],
+    "pins": [
+     [
+      -122.45,
+      37.68,
+      "COLMA",
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "say": "And the people who live there have a motto. It's great to be alive in Colma.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "graves",
+      0,
+      -5,
+      {}
+     ],
+     [
+      "sign",
+      0,
+      0.4,
+      {
+       "text": "IT'S GREAT TO BE|ALIVE IN COLMA",
+       "w": 3.9,
+       "h": 1.7,
+       "y": 3.7,
+       "bg": "#F2C230"
+      }
+     ]
+    ],
+    "people": [
+     [
+      -1.3,
+      2.6,
+      {
+       "seed": 3,
+       "act": "jump"
+      }
+     ],
+     [
+      0,
+      3,
+      {
+       "look": "inspector",
+       "act": "wave"
+      }
+     ],
+     [
+      1.3,
+      2.6,
+      {
+       "seed": 5,
+       "act": "jump"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.8,
+      12.5
+     ],
+     "look": [
+      0,
+      2.1,
+      0
+     ],
+     "to": [
+      0,
+      2.7,
+      11
+     ]
+    }
+   }
+  },
+  {
+   "say": "Which is the best attitude I've ever heard. You're outnumbered a thousand to one, and you make a joke.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "graves",
+      0,
+      -5,
+      {}
+     ],
+     [
+      "forest",
+      0,
+      -40,
+      {}
+     ]
+    ],
+    "people": [
+     [
+      0,
+      3,
+      {
+       "look": "inspector",
+       "act": "talk"
+      }
+     ],
+     [
+      1.8,
+      1.6,
+      {
+       "seed": 9,
+       "act": "wave"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.4,
+      11
+     ],
+     "look": [
+      0,
+      1.6,
+      2
+     ],
+     "to": [
+      0,
+      2.3,
+      9
+     ]
+    }
+   }
+  },
+  {
+   "say": "Because in this town, almost everybody is dead.",
+   "town": {
+    "set": "dusk",
+    "props": [
+     [
+      "graves",
+      0,
+      1,
+      {
+       "rows": 22
+      }
+     ],
+     [
+      "forest",
+      0,
+      -44,
+      {}
+     ]
+    ],
+    "people": [
+     [
+      0,
+      3.2,
+      {
+       "look": "inspector",
+       "act": "wave"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      8.5,
+      17
+     ],
+     "look": [
+      0,
+      1,
+      -8
+     ],
+     "to": [
+      0,
+      2.4,
+      10
+     ],
+     "look2": [
+      0,
+      1.7,
+      2
+     ]
+    }
+   }
+  }
+ ]
+}

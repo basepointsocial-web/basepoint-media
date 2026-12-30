@@ -1,12 +1,16 @@
 {
+ "title": "He bought unlimited first class flights for life",
+ "caption": "Where would you go first? #truestory #travel #business",
+ "series": "The Loophole Files",
  "voice": {
   "am_michael": 65,
   "am_fenrir": 35
  },
- "speed": 1.08,
- "accent": "#FF8A5C",
+ "speed": 1.1,
+ "accent": "#4FC3FF",
  "font": "Archivo Black",
- "min_seconds": 33,
+ "mood": "case",
+ "min_seconds": 61,
  "sources": [
   "https://en.wikipedia.org/wiki/AAirpass",
   "https://www.npr.org/transcripts/152286127",
@@ -14,11 +18,10 @@
  ],
  "lines": [
   {
-   "say": "An airline sold unlimited first class. For life.",
+   "say": "An airline sold unlimited first class. For life. Then somebody used it.",
    "url": "https://storage.orshot.com/stock/pixabay/video/995.mp4",
    "from": 2,
-   "focus": 0.5,
-   "big": "FOR LIFE"
+   "focus": 0.5
   },
   {
    "say": "It was nineteen eighty-one, and American Airlines needed cash.",
@@ -27,43 +30,58 @@
    "focus": 0.5
   },
   {
-   "say": "The price? Two hundred fifty thousand dollars. Once.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/20857.mp4",
-   "from": 11,
-   "focus": 0.4,
-   "big": "$250,000"
+   "say": "So it made an offer. Pay two hundred and fifty thousand dollars once, and fly first class anywhere. Forever.",
+   "paper": {
+    "type": "doc",
+    "title": "LIFETIME PASS",
+    "lines": [
+     "Price: $250,000",
+     "Class: First",
+     "Expires: Never"
+    ],
+    "mark": 2,
+    "gap": 165,
+    "stamp": "SOLD"
+   }
   },
   {
-   "say": "After that, any flight, anywhere, forever.",
+   "say": "On paper, it was brilliant. The airline got its money now, and rich people are busy.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/20857.mp4",
+   "from": 11,
+   "focus": 0.4
+  },
+  {
+   "say": "How often could they really fly?",
    "url": "https://storage.orshot.com/stock/pixabay/video/205505.mp4",
    "from": 1,
    "focus": 0.5
   },
   {
-   "say": "Only a few dozen people ever bought one.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/1383.mp4",
-   "from": 0,
-   "focus": 0.25
+   "say": "Only a few dozen people ever bought one. One of them took more than ten thousand flights.",
+   "paper": {
+    "type": "counter",
+    "to": 10000,
+    "label": "ONE MAN'S FLIGHTS",
+    "note": "on one ticket",
+    "post": "+"
+   }
   },
   {
-   "say": "And one of them took over ten thousand flights.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/30870.mp4",
-   "from": 3,
-   "focus": 0.5,
-   "big": "10,000"
-  },
-  {
-   "say": "He flew to New York about a thousand times.",
+   "say": "He went to New York about a thousand times. At that point, it's basically commuting.",
    "url": "https://storage.orshot.com/stock/pixabay/video/26115.mp4",
    "from": 0,
    "focus": 0.5
   },
   {
    "say": "The airline said one passenger was costing it a million dollars.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/376105.mp4",
-   "from": 1,
-   "focus": 0.5,
-   "big": "$1 MILLION"
+   "paper": {
+    "type": "counter",
+    "to": 1000000,
+    "pre": "$",
+    "label": "COST OF ONE PASSENGER",
+    "note": "according to the airline",
+    "stamp": "OUCH"
+   }
   },
   {
    "say": "So it started investigating its best customers.",
@@ -72,26 +90,45 @@
    "focus": 0.5
   },
   {
-   "say": "And in two thousand eight, his pass was cancelled.",
+   "say": "In two thousand eight, his pass was cancelled. The airline said he broke the rules. He sued. He never got it back.",
    "url": "https://storage.orshot.com/stock/pixabay/video/29806.mp4",
    "from": 2,
-   "focus": 0.5,
-   "big": "CANCELLED",
-   "pause": 0.4
+   "focus": 0.5
   },
   {
-   "say": "He sued. He never got it back.",
+   "say": "Here's what I think went wrong. The airline didn't sell too many tickets.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/1383.mp4",
+   "from": 0,
+   "focus": 0.25
+  },
+  {
+   "say": "It sold a few, to exactly the people who would use them most.",
+   "paper": {
+    "type": "versus",
+    "a": "WHO THEY PICTURED",
+    "a2": "busy, rarely flies",
+    "b": "WHO SHOWED UP",
+    "b2": "never gets off the plane",
+    "mid": "VS"
+   }
+  },
+  {
+   "say": "The word unlimited doesn't attract average customers. It attracts the one who believed you.",
    "url": "https://storage.orshot.com/stock/pixabay/video/198890.mp4",
    "from": 1,
    "focus": 0.5
   },
   {
-   "say": "Unlimited, for life. Until somebody actually used it.",
+   "say": "So be careful what you sell forever.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/30870.mp4",
+   "from": 3,
+   "focus": 0.5
+  },
+  {
+   "say": "Because an airline sold unlimited first class. For life.",
    "url": "https://storage.orshot.com/stock/pixabay/video/264862.mp4",
    "from": 1,
-   "focus": 0.5,
-   "pause": 0.5
+   "focus": 0.5
   }
- ],
- "build": 3
+ ]
 }

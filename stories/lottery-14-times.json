@@ -1,44 +1,81 @@
 {
+ "title": "He won the lottery 14 times. Legally.",
+ "caption": "It was just math. #truestory #math #lottery",
+ "series": "The Loophole Files",
  "voice": {
   "am_michael": 65,
   "am_fenrir": 35
  },
- "speed": 1.08,
- "accent": "#FFD23F",
- "font": "Anton",
- "min_seconds": 33,
+ "speed": 1.1,
+ "accent": "#5AE08A",
+ "font": "Archivo Black",
+ "mood": "case",
+ "min_seconds": 61,
  "sources": [
   "https://www.npr.org/transcripts/659988605",
   "https://thehustle.co/the-man-who-won-the-lottery-14-times-part-1"
  ],
  "lines": [
   {
-   "say": "This man won the lottery fourteen times.",
+   "say": "This man won the lottery fourteen times. And he didn't cheat.",
    "url": "https://storage.orshot.com/stock/pixabay/video/101953.mp4",
    "from": 1,
-   "focus": 0.5,
-   "big": "14 TIMES"
+   "focus": 0.5
   },
   {
-   "say": "He didn't cheat. He did the math.",
+   "say": "Most people pick a number and hope. Stefan Mandel asked a different question.",
    "url": "https://storage.orshot.com/stock/pixabay/video/159050.mp4",
    "from": 1,
    "focus": 0.5
   },
   {
-   "say": "Every lottery has a fixed number of combinations.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/161739.mp4",
-   "from": 3,
-   "focus": 0.5
+   "say": "What if you bought every number?",
+   "paper": {
+    "type": "grid",
+    "label": "EVERY COMBINATION",
+    "cols": 16,
+    "rows": 20,
+    "step": 1
+   }
   },
   {
-   "say": "So he waited for jackpots worth more than buying every single ticket.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/174006.mp4",
-   "from": 1,
-   "focus": 0.55
+   "say": "A lottery only has so many combinations. Usually, buying them all costs more than the prize.",
+   "paper": {
+    "type": "line",
+    "label": "THE JACKPOT",
+    "points": [
+     1,
+     1.6,
+     2.1,
+     2.9,
+     3.4
+    ],
+    "level": 6,
+    "levelLabel": "cost of every ticket",
+    "note": "Not worth it. Yet."
+   }
   },
   {
-   "say": "Then he found investors, and bought them.",
+   "say": "But when nobody wins, the jackpot grows. And sometimes it grows past the cost of every ticket.",
+   "paper": {
+    "type": "line",
+    "label": "THE JACKPOT",
+    "points": [
+     1,
+     2,
+     3.2,
+     4.6,
+     6.4,
+     9
+    ],
+    "level": 6,
+    "levelLabel": "cost of every ticket",
+    "note": "Now it is.",
+    "stamp": "BUY ALL"
+   }
+  },
+  {
+   "say": "So he waited. He found investors. And when the math worked, he bought.",
    "url": "https://storage.orshot.com/stock/pixabay/video/46284.mp4",
    "from": 1,
    "focus": 0.5
@@ -51,51 +88,83 @@
   },
   {
    "say": "Then he spotted Virginia. Only seven million combinations, at a dollar each.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/80314.mp4",
-   "from": 1,
-   "focus": 0.5,
-   "big": "7 MILLION"
+   "paper": {
+    "type": "map",
+    "center": [
+     [
+      -85,
+      38
+     ],
+     [
+      -78.6,
+      36.9
+     ]
+    ],
+    "zoom": [
+     1100,
+     4200
+    ],
+    "pins": [
+     [
+      -78.6,
+      37.5,
+      "VIRGINIA",
+      0.25
+     ]
+    ]
+   }
   },
   {
    "say": "In nineteen ninety-two, the jackpot hit twenty-seven million.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/153460.mp4",
-   "from": 0,
-   "focus": 0.4,
-   "big": "$27 MILLION"
+   "paper": {
+    "type": "counter",
+    "from": 7000000,
+    "to": 27000000,
+    "pre": "$",
+    "label": "VIRGINIA JACKPOT, 1992",
+    "color": "#2f7d4f"
+   }
   },
   {
-   "say": "His team had just days to buy millions of tickets.",
+   "say": "Now the problem wasn't math. It was paper. His team had days to buy millions of tickets from ordinary stores.",
    "url": "https://storage.orshot.com/stock/pixabay/video/292751.mp4",
    "from": 2,
    "focus": 0.35
   },
   {
-   "say": "They ran out of time. Some numbers were never bought.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/21222.mp4",
-   "from": 5,
-   "focus": 0.85,
-   "pause": 0.45
+   "say": "They ran out of time. Some combinations were never bought.",
+   "paper": {
+    "type": "grid",
+    "label": "TICKETS BOUGHT",
+    "cols": 16,
+    "rows": 20,
+    "fill": 0.76,
+    "stamp": "OUT OF TIME"
+   }
   },
   {
-   "say": "They won anyway.",
+   "say": "So after all that work to remove luck, they needed luck. And they got it.",
    "url": "https://storage.orshot.com/stock/pixabay/video/187509.mp4",
    "from": 0,
-   "focus": 0.5,
-   "pause": 0.4
+   "focus": 0.5
   },
   {
-   "say": "Lotteries changed the rules, so nobody could do it again.",
+   "say": "Then lotteries changed their rules. Which tells you something.",
    "url": "https://storage.orshot.com/stock/pixabay/video/198901.mp4",
    "from": 2,
    "focus": 0.5
   },
   {
+   "say": "The game was fine with you losing. It only changed when someone stopped gambling.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/153460.mp4",
+   "from": 0,
+   "focus": 0.4
+  },
+  {
    "say": "But by then, he had already won fourteen times.",
    "url": "https://storage.orshot.com/stock/pixabay/video/101953.mp4",
    "from": 6,
-   "focus": 0.5,
-   "pause": 0.5
+   "focus": 0.5
   }
- ],
- "build": 3
+ ]
 }

@@ -1,5 +1,5 @@
 name: Make videos
-# Builds a video for each story file added or changed on this branch. Free: standard runner, public repository.
+# Builds a video for each story file added or changed on this branch. Free: standard runners, public repository.
 on:
   push:
     branches: [storyforge]
@@ -8,35 +8,54 @@ permissions:
   contents: write
 concurrency: storyforge
 jobs:
-  make:
+  pick:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    outputs: { stories: "${{ steps.s.outputs.list }}" }
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }
+      - id: s
+        run: |
+          l=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'stories/*.json' | xargs -r -n1 basename -s .json | jq -R . | jq -sc .)
+          echo "list=$l" >> "$GITHUB_OUTPUT"
+  make:
+    needs: pick
+    if: needs.pick.outputs.stories != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: { story: "${{ fromJSON(needs.pick.outputs.stories) }}" }
+    steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
       - uses: actions/cache@v4
         with: { path: models, key: kokoro-v1.0-full }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
-      - name: Make
-        run: |
-          mkdir -p output
-          git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'stories/*.json' > changed.txt 2>/dev/null || ls stories/*.json > changed.txt
-          while read -r s; do
-            n=$(basename "$s" .json)
-            python make_short.py "$s" < /dev/null 2>&1 | tee "output/$n.log" || true
-          done < changed.txt
-      - name: Publish to the storyforge-output branch (keeps the 12 newest videos)
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt && cd studio && npm ci --no-audit --no-fund
+      - run: mkdir -p output && set -o pipefail && python make_short.py "stories/${{ matrix.story }}.json" 2>&1 | tee "output/${{ matrix.story }}.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "${{ matrix.story }}", path: "output/${{ matrix.story }}.*", retention-days: 3 }
+  publish:
+    needs: make
+    if: always() && needs.make.result != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: new, merge-multiple: true }
+      - name: Publish to the storyforge-output branch (keeps the 24 newest videos)
         run: |
           git config --global user.name "github-actions"
           git config --global user.email "github-actions@users.noreply.github.com"
-          mkdir ../pub && cd ../pub && git init -q -b storyforge-output
+          mkdir pub && cd pub && git init -q -b storyforge-output
           git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
           if git fetch -q --depth 1 origin storyforge-output; then git checkout -q FETCH_HEAD -- . ; fi
-          for f in ../"${GITHUB_WORKSPACE##*/}"/output/*; do [ -f "$f" ] && cp "$f" . ; done
-          date -u +%s > stamp
-          while read -r s; do echo "$(date -u +%s) $(basename "$s" .json)" >> order.txt; done < "$GITHUB_WORKSPACE/changed.txt"
-          tac order.txt | awk '!seen[$2]++' | head -12 | tac > o2 && mv o2 order.txt
+          cp ../new/* .
+          for f in ../new/*.mp4; do echo "$(date -u +%s) $(basename "$f" .mp4)" >> order.txt; done
+          tac order.txt | awk '!seen[$2]++' | head -24 | tac > o2 && mv o2 order.txt
           for f in *.mp4 *.jpg *.json *.log; do [ -e "$f" ] || continue; b="${f%.*}"; grep -q " $b\$" order.txt || rm -f "$f"; done
+          date -u +%s > stamp
           git add -A && git commit -qm "Finished videos" && git push -qf origin HEAD:storyforge-output

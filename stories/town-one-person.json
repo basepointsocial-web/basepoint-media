@@ -1,0 +1,1000 @@
+{
+ "title": "In this town, everybody is the mayor (real place)",
+ "caption": "Population: 1. Would you stay? #inthistown #nebraska #truestory",
+ "series": "In this town, but real",
+ "trend": "In this town",
+ "voice": {
+  "am_puck": 70,
+  "am_michael": 30
+ },
+ "speed": 1.12,
+ "accent": "#FF7A59",
+ "font": "Archivo Black",
+ "mood": "town",
+ "min_seconds": 35,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Monowi,_Nebraska",
+  "https://en.wikipedia.org/wiki/Elsie_Eiler",
+  "https://www.upworthy.com/monowi-nebraska-population-one-elsie-eiler/",
+  "https://www.foxnews.com/travel/americas-smallest-town-has-1-resident.amp"
+ ],
+ "lines": [
+  {
+   "say": "In this town, everybody is the mayor.",
+   "town": {
+    "set": "plains",
+    "props": [
+     [
+      "house",
+      0,
+      -3,
+      {
+       "c": "#e8dcc2",
+       "w": 4.4,
+       "sign": "TAVERN"
+      }
+     ],
+     [
+      "sign",
+      -1.25,
+      0,
+      {
+       "text": "MONOWI|POP. 1",
+       "w": 2.3,
+       "h": 1.5,
+       "y": 3.2
+      }
+     ]
+    ],
+    "people": [
+     [
+      1,
+      1.6,
+      {
+       "look": "elder",
+       "act": "wave"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.6,
+      14
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ],
+     "to": [
+      0,
+      2.4,
+      12
+     ]
+    }
+   }
+  },
+  {
+   "say": "Because everybody is one person.",
+   "town": {
+    "set": "plains",
+    "props": [
+     [
+      "house",
+      0,
+      -3,
+      {
+       "c": "#e8dcc2",
+       "w": 4.4,
+       "sign": "TAVERN"
+      }
+     ],
+     [
+      "road",
+      0,
+      14,
+      {
+       "w": 3
+      }
+     ]
+    ],
+    "people": [
+     [
+      0,
+      1.5,
+      {
+       "look": "elder",
+       "act": "shrug"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.2,
+      9
+     ],
+     "look": [
+      0,
+      1.6,
+      0
+     ],
+     "to": [
+      0,
+      9,
+      34
+     ],
+     "look2": [
+      0,
+      1,
+      -4
+     ]
+    }
+   }
+  },
+  {
+   "say": "She's the mayor. She's the clerk. She's the treasurer.",
+   "town": [
+    {
+     "set": "room",
+     "props": [
+      [
+       "wall",
+       0,
+       -3.4,
+       {}
+      ],
+      [
+       "desk",
+       0,
+       0,
+       {
+        "text": "MAYOR"
+       }
+      ],
+      [
+       "window",
+       0,
+       -3.1,
+       {
+        "y": 4.1
+       }
+      ]
+     ],
+     "people": [
+      [
+       0,
+       -1.1,
+       {
+        "look": "elder",
+        "act": "talk"
+       }
+      ]
+     ],
+     "cam": {
+      "from": [
+       0,
+       2.6,
+       8.8
+      ],
+      "look": [
+       0,
+       1.6,
+       0
+      ]
+     }
+    },
+    {
+     "set": "room",
+     "props": [
+      [
+       "wall",
+       0,
+       -3.4,
+       {}
+      ],
+      [
+       "desk",
+       0,
+       0,
+       {
+        "text": "CLERK"
+       }
+      ],
+      [
+       "window",
+       0,
+       -3.1,
+       {
+        "y": 4.1
+       }
+      ]
+     ],
+     "people": [
+      [
+       0,
+       -1.1,
+       {
+        "look": "elder",
+        "act": "talk"
+       }
+      ]
+     ],
+     "cam": {
+      "from": [
+       0,
+       2.6,
+       8.8
+      ],
+      "look": [
+       0,
+       1.6,
+       0
+      ]
+     }
+    },
+    {
+     "set": "room",
+     "props": [
+      [
+       "wall",
+       0,
+       -3.4,
+       {}
+      ],
+      [
+       "desk",
+       0,
+       0,
+       {
+        "text": "TREASURER"
+       }
+      ],
+      [
+       "window",
+       0,
+       -3.1,
+       {
+        "y": 4.1
+       }
+      ]
+     ],
+     "people": [
+      [
+       0,
+       -1.1,
+       {
+        "look": "elder",
+        "act": "talk"
+       }
+      ]
+     ],
+     "cam": {
+      "from": [
+       0,
+       2.6,
+       8.8
+      ],
+      "look": [
+       0,
+       1.6,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "say": "She's the librarian. And she runs the only bar.",
+   "town": [
+    {
+     "set": "room",
+     "props": [
+      [
+       "books",
+       0,
+       -2.6,
+       {}
+      ]
+     ],
+     "people": [
+      [
+       0,
+       0.4,
+       {
+        "look": "elder",
+        "act": "read"
+       }
+      ]
+     ],
+     "cam": {
+      "from": [
+       0,
+       2.5,
+       9
+      ],
+      "look": [
+       0,
+       1.8,
+       0
+      ]
+     }
+    },
+    {
+     "set": "room",
+     "props": [
+      [
+       "bar",
+       0,
+       0,
+       {}
+      ],
+      [
+       "wall",
+       0,
+       -3.4,
+       {}
+      ]
+     ],
+     "people": [
+      [
+       0,
+       -1.2,
+       {
+        "look": "elder",
+        "act": "talk"
+       }
+      ]
+     ],
+     "cam": {
+      "from": [
+       0,
+       2.9,
+       9.5
+      ],
+      "look": [
+       0,
+       2.2,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "say": "But a bar needs a liquor license. And the mayor has to approve it.",
+   "town": {
+    "set": "room",
+    "props": [
+     [
+      "wall",
+      0,
+      -3.4,
+      {}
+     ],
+     [
+      "desk",
+      0,
+      0,
+      {
+       "text": "MAYOR"
+      }
+     ]
+    ],
+    "people": [
+     [
+      0,
+      -1.1,
+      {
+       "look": "elder",
+       "act": "read"
+      }
+     ],
+     [
+      1.45,
+      1,
+      {
+       "look": "inspector",
+       "act": "talk",
+       "face": -35
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.6,
+      11.6
+     ],
+     "look": [
+      0,
+      1.7,
+      0
+     ],
+     "to": [
+      0,
+      2.5,
+      10.6
+     ]
+    }
+   }
+  },
+  {
+   "say": "Luckily, they know each other.",
+   "paper": {
+    "type": "doc",
+    "title": "LIQUOR LICENSE",
+    "lines": [
+     "Town: Monowi",
+     "Applicant: Elsie",
+     "Approved by: Elsie"
+    ],
+    "mark": 2,
+    "gap": 170,
+    "stamp": "APPROVED",
+    "bg": "#5a3a32"
+   }
+  },
+  {
+   "say": "I tried to file a complaint. Guess who I talked to.",
+   "town": {
+    "set": "room",
+    "props": [
+     [
+      "wall",
+      0,
+      -3.4,
+      {}
+     ],
+     [
+      "desk",
+      0,
+      0,
+      {
+       "text": "COMPLAINTS"
+      }
+     ]
+    ],
+    "people": [
+     [
+      0,
+      -1.1,
+      {
+       "look": "elder",
+       "act": "shrug"
+      }
+     ],
+     [
+      -1.35,
+      1.2,
+      {
+       "look": "inspector",
+       "act": "shock",
+       "face": 60
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.6,
+      11.8
+     ],
+     "look": [
+      0,
+      1.7,
+      0
+     ],
+     "to": [
+      0,
+      2.5,
+      10.8
+     ]
+    }
+   }
+  },
+  {
+   "say": "There used to be more people. About a hundred, when she was born.",
+   "town": {
+    "set": "dusk",
+    "props": [
+     [
+      "house",
+      -3.4,
+      -5,
+      {}
+     ],
+     [
+      "house",
+      3.4,
+      -5,
+      {}
+     ],
+     [
+      "house",
+      0,
+      -10,
+      {}
+     ],
+     [
+      "house",
+      -6,
+      -13,
+      {}
+     ],
+     [
+      "house",
+      6,
+      -13,
+      {}
+     ]
+    ],
+    "people": [
+     [
+      -2.6,
+      1,
+      {
+       "seed": 30,
+       "act": "walk",
+       "to": [
+        -4.2,
+        1
+       ]
+      }
+     ],
+     [
+      -1.2,
+      2.4,
+      {
+       "seed": 31,
+       "act": "wave"
+      }
+     ],
+     [
+      0.3,
+      0.6,
+      {
+       "seed": 32,
+       "act": "idle"
+      }
+     ],
+     [
+      1.7,
+      2,
+      {
+       "seed": 33,
+       "act": "talk"
+      }
+     ],
+     [
+      2.8,
+      0.4,
+      {
+       "seed": 34,
+       "act": "walk",
+       "to": [
+        1.1999999999999997,
+        0.4
+       ]
+      }
+     ],
+     [
+      -0.4,
+      -2,
+      {
+       "seed": 35,
+       "act": "wave"
+      }
+     ],
+     [
+      1.2,
+      -1.6,
+      {
+       "seed": 36,
+       "act": "idle"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      4,
+      17
+     ],
+     "look": [
+      0,
+      2,
+      -2
+     ],
+     "to": [
+      0,
+      3.4,
+      14.5
+     ]
+    }
+   }
+  },
+  {
+   "say": "Then they moved away, one family at a time.",
+   "town": {
+    "set": "dusk",
+    "props": [
+     [
+      "road",
+      0,
+      0,
+      {}
+     ],
+     [
+      "house",
+      -4,
+      -9,
+      {
+       "glow": 0
+      }
+     ],
+     [
+      "house",
+      4,
+      -9,
+      {
+       "glow": 0
+      }
+     ],
+     [
+      "car",
+      0,
+      2,
+      {
+       "move": [
+        0,
+        -26
+       ],
+       "face": 180,
+       "seed": 2
+      }
+     ],
+     [
+      "car",
+      0,
+      8,
+      {
+       "move": [
+        0,
+        -22
+       ],
+       "face": 180,
+       "c": "#e0a23b"
+      }
+     ]
+    ],
+    "people": [
+     [
+      -2.3,
+      2.5,
+      {
+       "look": "elder",
+       "act": "wave",
+       "face": 140
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      3.6,
+      15
+     ],
+     "look": [
+      0,
+      1.9,
+      -4
+     ]
+    }
+   }
+  },
+  {
+   "say": "In two thousand four, her husband died. And that left one.",
+   "town": {
+    "set": "dusk",
+    "props": [
+     [
+      "house",
+      0,
+      -3,
+      {
+       "c": "#e8dcc2",
+       "w": 4.4,
+       "sign": "TAVERN"
+      }
+     ],
+     [
+      "sign",
+      1.1,
+      0.6,
+      {
+       "text": "MONOWI|POP. 1",
+       "w": 2.1,
+       "h": 1.4,
+       "y": 2.6
+      }
+     ]
+    ],
+    "people": [
+     [
+      -0.9,
+      2.2,
+      {
+       "look": "elder",
+       "act": "idle"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.4,
+      11.4
+     ],
+     "look": [
+      0,
+      1.7,
+      0
+     ],
+     "to": [
+      0,
+      3,
+      17
+     ]
+    }
+   },
+   "pause": 0.5
+  },
+  {
+   "say": "So she opened a library in his name. Thousands of books, for a town of one.",
+   "town": {
+    "set": "room",
+    "props": [
+     [
+      "books",
+      0,
+      -3,
+      {
+       "w": 9,
+       "rows": 7
+      }
+     ]
+    ],
+    "people": [
+     [
+      0,
+      0.6,
+      {
+       "look": "elder",
+       "act": "read"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.2,
+      8.5
+     ],
+     "look": [
+      0,
+      1.7,
+      0
+     ],
+     "to": [
+      0,
+      4,
+      15
+     ],
+     "look2": [
+      0,
+      3.3,
+      -2
+     ]
+    }
+   }
+  },
+  {
+   "say": "This is a real place. Monowi, Nebraska.",
+   "paper": {
+    "type": "map",
+    "center": [
+     [
+      -96,
+      39
+     ],
+     [
+      -98.3,
+      42.4
+     ]
+    ],
+    "zoom": [
+     900,
+     2600
+    ],
+    "pins": [
+     [
+      -98.33,
+      42.83,
+      "MONOWI",
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "say": "And here's what I think. A town isn't how many people live there.",
+   "town": {
+    "set": "plains",
+    "props": [
+     [
+      "house",
+      0,
+      -3,
+      {
+       "c": "#e8dcc2",
+       "w": 4.4,
+       "sign": "TAVERN"
+      }
+     ]
+    ],
+    "people": [
+     [
+      -0.8,
+      2.6,
+      {
+       "look": "inspector",
+       "act": "talk"
+      }
+     ],
+     [
+      0.95,
+      2.2,
+      {
+       "look": "elder",
+       "act": "idle"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.4,
+      12.6
+     ],
+     "look": [
+      0,
+      1.6,
+      2
+     ],
+     "to": [
+      0,
+      2.3,
+      11.2
+     ]
+    }
+   }
+  },
+  {
+   "say": "It's whether somebody still opens the door.",
+   "town": {
+    "set": "dusk",
+    "props": [
+     [
+      "house",
+      0,
+      -3,
+      {
+       "c": "#e8dcc2",
+       "w": 4.4,
+       "sign": "OPEN",
+       "glow": 1.2
+      }
+     ]
+    ],
+    "people": [
+     [
+      0,
+      -0.7,
+      {
+       "look": "elder",
+       "act": "wave"
+      }
+     ],
+     [
+      -2,
+      4,
+      {
+       "look": "inspector",
+       "act": "walk",
+       "to": [
+        -0.9,
+        1.2
+       ],
+       "arrive": 2
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.5,
+      12
+     ],
+     "look": [
+      0,
+      1.7,
+      -1
+     ],
+     "to": [
+      0,
+      2.3,
+      9.6
+     ]
+    }
+   }
+  },
+  {
+   "say": "And in this town, everybody does.",
+   "town": {
+    "set": "plains",
+    "props": [
+     [
+      "house",
+      0,
+      -3,
+      {
+       "c": "#e8dcc2",
+       "w": 4.4,
+       "sign": "TAVERN"
+      }
+     ],
+     [
+      "sign",
+      -1.25,
+      0,
+      {
+       "text": "MONOWI|POP. 1",
+       "w": 2.3,
+       "h": 1.5,
+       "y": 3.2
+      }
+     ]
+    ],
+    "people": [
+     [
+      1,
+      1.6,
+      {
+       "look": "elder",
+       "act": "wave"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.4,
+      12
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ],
+     "to": [
+      0,
+      2.6,
+      14
+     ]
+    }
+   }
+  }
+ ]
+}

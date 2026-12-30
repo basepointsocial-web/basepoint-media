@@ -1,69 +1,155 @@
 {
+ "title": "He sold land in a country that didn't exist",
+ "caption": "What was the first red flag? #truestory #history #scam",
+ "series": "The Loophole Files",
  "voice": {
   "am_michael": 65,
   "am_fenrir": 35
  },
- "speed": 1.05,
- "accent": "#7CE38B",
- "font": "Archivo Black",
- "min_seconds": 33,
+ "speed": 1.1,
+ "accent": "#FF6B5E",
+ "font": "Anton",
+ "mood": "case",
+ "min_seconds": 61,
  "sources": [
   "https://en.wikipedia.org/wiki/Gregor_MacGregor",
   "https://www.history.com/articles/the-con-man-who-invented-his-own-country"
  ],
  "lines": [
   {
-   "say": "This man sold land in a country that didn't exist.",
+   "say": "This man sold land in a country that didn't exist. And people moved there.",
    "url": "https://storage.orshot.com/stock/pixabay/video/106885.mp4",
    "from": 8,
    "focus": 0.5
   },
   {
-   "say": "In the eighteen twenties, a Scottish soldier came home with a title.",
+   "say": "In the eighteen twenties, a Scottish soldier named Gregor MacGregor came home with a title.",
    "url": "https://storage.orshot.com/stock/pixabay/video/115543.mp4",
    "from": 6,
    "focus": 0.5
   },
   {
-   "say": "He said he was the prince of a place called Poyais.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/45085.mp4",
-   "from": 8,
-   "focus": 0.5,
-   "big": "POYAIS",
-   "speak": "He said he was the prince of a place called Poy ice."
+   "say": "He said he was the prince of Poyais, a rich little country in Central America.",
+   "paper": {
+    "type": "map",
+    "center": [
+     [
+      -78,
+      22
+     ],
+     [
+      -84.4,
+      14
+     ]
+    ],
+    "zoom": [
+     700,
+     2300
+    ],
+    "pins": [
+     [
+      -84.6,
+      15.4,
+      "POYAIS",
+      0.3,
+      1
+     ]
+    ]
+   }
   },
   {
-   "say": "Rich soil. Friendly people. Clean rivers.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/132204.mp4",
-   "from": 1,
-   "focus": 0.5
+   "say": "Good soil. Clean rivers. Friendly people. And a hundred acres for just eleven pounds.",
+   "paper": {
+    "type": "doc",
+    "title": "LAND FOR SALE",
+    "lines": [
+     "Good soil",
+     "Clean rivers",
+     "Friendly people",
+     "100 acres: 11 pounds"
+    ],
+    "mark": 3,
+    "gap": 140
+   }
   },
   {
-   "say": "There was a guidebook. There was even money.",
+   "say": "You'd want proof. He had proof. There was a guidebook. There was even Poyais money.",
    "url": "https://storage.orshot.com/stock/pixabay/video/327876.mp4",
    "from": 1,
    "focus": 0.5
   },
   {
-   "say": "A hundred acres cost just eleven pounds.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/107242.mp4",
-   "from": 0,
-   "focus": 0.5,
-   "big": "\u00a311"
+   "say": "That's the clever part, and the cruel part. He didn't ask people to trust him.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/45085.mp4",
+   "from": 8,
+   "focus": 0.5
   },
   {
-   "say": "So about two hundred fifty people sailed there.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/200245.mp4",
-   "from": 2,
-   "focus": 0.5,
-   "big": "250 PEOPLE"
+   "say": "He gave them paper, and they trusted the paper.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/106885.mp4",
+   "from": 30,
+   "focus": 0.5
+  },
+  {
+   "say": "So about two hundred and fifty people sailed.",
+   "paper": {
+    "type": "map",
+    "center": [
+     [
+      -35,
+      42
+     ],
+     [
+      -72,
+      22
+     ]
+    ],
+    "zoom": [
+     430,
+     760
+    ],
+    "route": [
+     [
+      -3,
+      55.9
+     ],
+     [
+      -30,
+      45
+     ],
+     [
+      -66,
+      20
+     ],
+     [
+      -84.6,
+      15.8
+     ]
+    ],
+    "pins": [
+     [
+      -3,
+      55.9,
+      "SCOTLAND",
+      0
+     ],
+     [
+      -84.6,
+      15.4,
+      "POYAIS?",
+      0.7,
+      1
+     ]
+    ]
+   },
+   "pause": 0.5
   },
   {
    "say": "They found jungle.",
    "url": "https://storage.orshot.com/stock/pixabay/video/146460.mp4",
    "from": 2,
    "focus": 0.5,
-   "pause": 0.7
+   "pause": 0.5
   },
   {
    "say": "No town. No farms. No country.",
@@ -76,27 +162,36 @@
    "url": "https://storage.orshot.com/stock/pixabay/video/67047.mp4",
    "from": 5,
    "focus": 0.5,
-   "pause": 0.45
+   "pause": 0.8
   },
   {
-   "say": "And him? He moved to Paris, and tried it again.",
+   "say": "And MacGregor? He went to Paris, and tried it again. He was never convicted.",
    "url": "https://storage.orshot.com/stock/pixabay/video/282814.mp4",
    "from": 1,
    "focus": 0.5
   },
   {
-   "say": "He was never convicted.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/54904.mp4",
-   "from": 2,
+   "say": "We like to think we'd have spotted it. But those people did what careful people do. They looked at the evidence.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/132204.mp4",
+   "from": 1,
    "focus": 0.5
   },
   {
-   "say": "All for a country that only existed on paper.",
+   "say": "And every bit of it came from the man selling the land.",
+   "paper": {
+    "type": "versus",
+    "a": "THE PROOF",
+    "a2": "guidebook, money, title",
+    "b": "THE SELLER",
+    "b2": "same man",
+    "mid": "="
+   }
+  },
+  {
+   "say": "In a country that didn't exist.",
    "url": "https://storage.orshot.com/stock/pixabay/video/106885.mp4",
    "from": 44,
-   "focus": 0.5,
-   "pause": 0.7
+   "focus": 0.5
   }
- ],
- "build": 3
+ ]
 }

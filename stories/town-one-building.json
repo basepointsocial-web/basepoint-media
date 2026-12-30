@@ -1,0 +1,1009 @@
+{
+ "title": "In this town, everybody lives in ONE building (real place)",
+ "caption": "Would you live here? This one is real. #inthistown #alaska #truestory",
+ "series": "In this town, but real",
+ "trend": "In this town",
+ "voice": {
+  "am_puck": 70,
+  "am_michael": 30
+ },
+ "speed": 1.12,
+ "accent": "#F2C230",
+ "font": "Archivo Black",
+ "mood": "town",
+ "min_seconds": 35,
+ "sources": [
+  "https://www.smithsonianmag.com/travel/visit-town-where-every-resident-lives-same-building-180959081/",
+  "https://allthatsinteresting.com/whittier-alaska",
+  "https://www.yahoo.com/news/quirky-once-isolated-alaska-town-130054363.html",
+  "https://www.nhpr.org/national/2015-01-18/welcome-to-whittier-alaska-a-community-under-one-roof"
+ ],
+ "lines": [
+  {
+   "say": "In this town, everybody lives in the same building.",
+   "town": {
+    "set": "snow",
+    "props": [
+     [
+      "tower",
+      0,
+      -9,
+      {}
+     ],
+     [
+      "mountains",
+      0,
+      -46,
+      {}
+     ]
+    ],
+    "people": [
+     [
+      -3.2,
+      3,
+      {
+       "seed": 2,
+       "act": "wave"
+      }
+     ],
+     [
+      -1.6,
+      2.2,
+      {
+       "seed": 3,
+       "act": "jump"
+      }
+     ],
+     [
+      0,
+      3.4,
+      {
+       "look": "inspector",
+       "act": "wave"
+      }
+     ],
+     [
+      1.7,
+      2.4,
+      {
+       "seed": 5,
+       "act": "wave"
+      }
+     ],
+     [
+      3.3,
+      3,
+      {
+       "seed": 8,
+       "act": "jump"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      4,
+      31
+     ],
+     "look": [
+      0,
+      5.2,
+      -6
+     ],
+     "to": [
+      0,
+      4,
+      24
+     ]
+    }
+   }
+  },
+  {
+   "say": "Okay. Almost everybody. But look.",
+   "town": {
+    "set": "snow",
+    "props": [
+     [
+      "tower",
+      0,
+      -9,
+      {}
+     ],
+     [
+      "mountains",
+      0,
+      -46,
+      {}
+     ]
+    ],
+    "people": [
+     [
+      0,
+      4,
+      {
+       "look": "inspector",
+       "act": "talk"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0.6,
+      2.4,
+      12.5
+     ],
+     "look": [
+      0,
+      1.7,
+      4
+     ],
+     "to": [
+      0.2,
+      2.3,
+      10.5
+     ]
+    }
+   }
+  },
+  {
+   "say": "The post office is in there. The market. The church. The police.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "cutaway",
+      0,
+      -4,
+      {
+       "stops": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    ],
+    "people": [],
+    "cam": {
+     "from": [
+      1.2,
+      2.5,
+      14.5
+     ],
+     "look": [
+      0.3,
+      1.6,
+      -4
+     ],
+     "to": [
+      1.2,
+      10.5,
+      14.5
+     ],
+     "look2": [
+      0.3,
+      9.6,
+      -4
+     ]
+    },
+    "sky": "#a9c4d8",
+    "ground": "#eef3f7"
+   }
+  },
+  {
+   "say": "Need groceries? Elevator. Late for church? Also the elevator.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "cutaway",
+      0,
+      -4,
+      {
+       "stops": [
+        5,
+        1,
+        2
+       ]
+      }
+     ]
+    ],
+    "people": [],
+    "cam": {
+     "from": [
+      1.6,
+      14,
+      11.5
+     ],
+     "look": [
+      1,
+      14,
+      -4
+     ],
+     "to": [
+      1.6,
+      6.6,
+      11.5
+     ],
+     "look2": [
+      1,
+      6.4,
+      -4
+     ]
+    },
+    "sky": "#a9c4d8",
+    "ground": "#eef3f7"
+   }
+  },
+  {
+   "say": "Even school. There's a tunnel, so kids don't have to go outside.",
+   "town": {
+    "set": "room",
+    "props": [
+     [
+      "wall",
+      0,
+      -5,
+      {
+       "c": "#8fa7b8"
+      }
+     ],
+     [
+      "sign",
+      0,
+      -4.4,
+      {
+       "text": "SCHOOL →",
+       "w": 4.4,
+       "h": 1.3,
+       "y": 4.4,
+       "bg": "#F2C230"
+      }
+     ]
+    ],
+    "people": [
+     [
+      -4.5,
+      0,
+      {
+       "seed": 3,
+       "act": "walk",
+       "to": [
+        3.2,
+        0
+       ],
+       "size": 0.75,
+       "pace": 1.2
+      }
+     ],
+     [
+      -6,
+      0.8,
+      {
+       "seed": 6,
+       "act": "walk",
+       "to": [
+        1.6,
+        0.8
+       ],
+       "size": 0.7,
+       "pace": 1.2
+      }
+     ],
+     [
+      -7.4,
+      0,
+      {
+       "seed": 9,
+       "act": "walk",
+       "to": [
+        0.2,
+        0
+       ],
+       "size": 0.78,
+       "pace": 1.2
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.4,
+      11.5
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "say": "Which is smart. Because outside, the wind can hit sixty miles an hour.",
+   "town": {
+    "set": "storm",
+    "props": [
+     [
+      "tower",
+      3,
+      -20,
+      {
+       "glow": 1
+      }
+     ],
+     [
+      "tree",
+      -3,
+      -3,
+      {
+       "snow": 1
+      }
+     ],
+     [
+      "tree",
+      3.6,
+      -6,
+      {
+       "snow": 1
+      }
+     ]
+    ],
+    "people": [
+     [
+      0,
+      2,
+      {
+       "look": "inspector",
+       "act": "cold"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.2,
+      11.5
+     ],
+     "look": [
+      0,
+      1.7,
+      0
+     ],
+     "to": [
+      0,
+      2.1,
+      9.4
+     ]
+    }
+   }
+  },
+  {
+   "say": "So I tried to leave.",
+   "town": {
+    "set": "snow",
+    "props": [
+     [
+      "road",
+      0,
+      0,
+      {}
+     ],
+     [
+      "car",
+      0.2,
+      3,
+      {
+       "c": "#C8372D",
+       "move": [
+        0,
+        -13
+       ]
+      }
+     ],
+     [
+      "tunnel",
+      0,
+      -20,
+      {}
+     ],
+     [
+      "mountains",
+      0,
+      -46,
+      {}
+     ]
+    ],
+    "people": [],
+    "cam": {
+     "from": [
+      0,
+      3.4,
+      16
+     ],
+     "look": [
+      0,
+      2.2,
+      -8
+     ]
+    }
+   }
+  },
+  {
+   "say": "There's one road. It's a tunnel, two and a half miles long, with one lane.",
+   "town": {
+    "set": "snow",
+    "props": [
+     [
+      "road",
+      0,
+      0,
+      {
+       "w": 4
+      }
+     ],
+     [
+      "tunnel",
+      0,
+      -14,
+      {
+       "text": "2.5 MILES · ONE LANE"
+      }
+     ]
+    ],
+    "people": [
+     [
+      -1.6,
+      -2,
+      {
+       "look": "inspector",
+       "act": "point",
+       "face": 150
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      3.2,
+      12.5
+     ],
+     "look": [
+      0,
+      3.7,
+      -12
+     ],
+     "to": [
+      0,
+      3.4,
+      8.5
+     ]
+    }
+   }
+  },
+  {
+   "say": "The cars take turns. And they share it with a train.",
+   "town": {
+    "set": "snow",
+    "props": [
+     [
+      "road",
+      0,
+      0,
+      {
+       "w": 4
+      }
+     ],
+     [
+      "tunnel",
+      0,
+      -14,
+      {}
+     ],
+     [
+      "train",
+      0,
+      -17,
+      {
+       "move": [
+        0,
+        13
+       ]
+      }
+     ],
+     [
+      "car",
+      -3.2,
+      1,
+      {
+       "seed": 4
+      }
+     ]
+    ],
+    "people": [
+     [
+      2.6,
+      0.5,
+      {
+       "look": "inspector",
+       "act": "panic"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      3.4,
+      14
+     ],
+     "look": [
+      0,
+      2.9,
+      -6
+     ]
+    }
+   }
+  },
+  {
+   "say": "And at night, it closes.",
+   "town": {
+    "set": "snownight",
+    "props": [
+     [
+      "road",
+      0,
+      0,
+      {
+       "w": 4
+      }
+     ],
+     [
+      "tunnel",
+      0,
+      -14,
+      {
+       "door": 0.05
+      }
+     ]
+    ],
+    "people": [
+     [
+      0,
+      -4,
+      {
+       "look": "inspector",
+       "act": "shock",
+       "face": 180
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0.4,
+      3.2,
+      9
+     ],
+     "look": [
+      0,
+      3.6,
+      -12
+     ]
+    }
+   }
+  },
+  {
+   "say": "So I guess I live in the building now.",
+   "town": {
+    "set": "room",
+    "props": [
+     [
+      "wall",
+      0,
+      -3.4,
+      {}
+     ],
+     [
+      "bed",
+      -2.2,
+      -1.2,
+      {}
+     ],
+     [
+      "window",
+      1.4,
+      -3.1,
+      {
+       "y": 3.5,
+       "c": "#2b3a5c"
+      }
+     ]
+    ],
+    "people": [
+     [
+      -0.1,
+      0.8,
+      {
+       "look": "inspector",
+       "act": "shrug"
+      }
+     ],
+     [
+      1.75,
+      -1,
+      {
+       "seed": 4,
+       "act": "wave"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.4,
+      11
+     ],
+     "look": [
+      0,
+      1.7,
+      0
+     ],
+     "to": [
+      0,
+      2.2,
+      9.6
+     ]
+    }
+   }
+  },
+  {
+   "say": "This is a real place. Whittier, Alaska. About two hundred and seventy people.",
+   "paper": {
+    "type": "map",
+    "center": [
+     [
+      -140,
+      56
+     ],
+     [
+      -148.7,
+      60.2
+     ]
+    ],
+    "zoom": [
+     700,
+     3600
+    ],
+    "pins": [
+     [
+      -148.68,
+      60.77,
+      "WHITTIER",
+      0.3
+     ]
+    ]
+   },
+   "speak": "This is a real place. Whittier, Alaska. About two hundred and seventy people."
+  },
+  {
+   "say": "It was built for the army. The soldiers left, and a town moved in.",
+   "town": [
+    {
+     "set": "snow",
+     "props": [
+      [
+       "tower",
+       0,
+       -9,
+       {}
+      ],
+      [
+       "mountains",
+       0,
+       -46,
+       {}
+      ]
+     ],
+     "people": [
+      [
+       -3,
+       1,
+       {
+        "seed": 20,
+        "act": "walk",
+        "coat": "#59643f",
+        "hat": "#59643f",
+        "to": [
+         4,
+         1
+        ]
+       }
+      ],
+      [
+       -1.6,
+       1.8,
+       {
+        "seed": 21,
+        "act": "walk",
+        "coat": "#59643f",
+        "hat": "#59643f",
+        "to": [
+         5.4,
+         1.8
+        ]
+       }
+      ],
+      [
+       -0.2,
+       1,
+       {
+        "seed": 22,
+        "act": "walk",
+        "coat": "#59643f",
+        "hat": "#59643f",
+        "to": [
+         6.8,
+         1
+        ]
+       }
+      ],
+      [
+       1.2,
+       1.8,
+       {
+        "seed": 23,
+        "act": "walk",
+        "coat": "#59643f",
+        "hat": "#59643f",
+        "to": [
+         8.2,
+         1.8
+        ]
+       }
+      ]
+     ],
+     "cam": {
+      "from": [
+       0,
+       3,
+       18
+      ],
+      "look": [
+       0,
+       2.6,
+       -4
+      ]
+     }
+    },
+    {
+     "set": "snow",
+     "props": [
+      [
+       "tower",
+       0,
+       -9,
+       {}
+      ],
+      [
+       "mountains",
+       0,
+       -46,
+       {}
+      ]
+     ],
+     "people": [
+      [
+       -3,
+       6,
+       {
+        "seed": 2,
+        "act": "run",
+        "to": [
+         -1.2000000000000002,
+         -4.5
+        ]
+       }
+      ],
+      [
+       -1.4,
+       7.5,
+       {
+        "seed": 3,
+        "act": "run",
+        "to": [
+         -0.5599999999999999,
+         -4.5
+        ]
+       }
+      ],
+      [
+       0.4,
+       6.4,
+       {
+        "seed": 4,
+        "act": "run",
+        "to": [
+         0.16000000000000003,
+         -4.5
+        ]
+       }
+      ],
+      [
+       2,
+       7.4,
+       {
+        "seed": 5,
+        "act": "run",
+        "to": [
+         0.8,
+         -4.5
+        ]
+       }
+      ],
+      [
+       3.3,
+       6,
+       {
+        "seed": 6,
+        "act": "run",
+        "to": [
+         1.32,
+         -4.5
+        ]
+       }
+      ]
+     ],
+     "cam": {
+      "from": [
+       0,
+       3.4,
+       19
+      ],
+      "look": [
+       0,
+       2.8,
+       -4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "say": "Honestly? It's not a weird town. It's a normal town, standing up.",
+   "town": {
+    "set": "dusk",
+    "props": [
+     [
+      "tower",
+      0,
+      -9,
+      {
+       "glow": 0.9
+      }
+     ],
+     [
+      "mountains",
+      0,
+      -46,
+      {}
+     ]
+    ],
+    "people": [
+     [
+      0,
+      4,
+      {
+       "look": "inspector",
+       "act": "talk"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0.4,
+      2.2,
+      11
+     ],
+     "look": [
+      0,
+      1.8,
+      4
+     ],
+     "to": [
+      0.4,
+      2.6,
+      15
+     ],
+     "look2": [
+      0,
+      7.6,
+      -8
+     ]
+    },
+    "ground": "#e9edf2"
+   }
+  },
+  {
+   "say": "And in this town, everybody lives in the same building.",
+   "town": {
+    "set": "snownight",
+    "props": [
+     [
+      "tower",
+      0,
+      -9,
+      {
+       "lit": 8,
+       "glow": 1
+      }
+     ],
+     [
+      "mountains",
+      0,
+      -46,
+      {}
+     ]
+    ],
+    "people": [
+     [
+      -3.2,
+      3,
+      {
+       "seed": 2,
+       "act": "wave"
+      }
+     ],
+     [
+      -1.6,
+      2.2,
+      {
+       "seed": 3,
+       "act": "jump"
+      }
+     ],
+     [
+      0,
+      3.4,
+      {
+       "look": "inspector",
+       "act": "wave"
+      }
+     ],
+     [
+      1.7,
+      2.4,
+      {
+       "seed": 5,
+       "act": "wave"
+      }
+     ],
+     [
+      3.3,
+      3,
+      {
+       "seed": 8,
+       "act": "jump"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      4,
+      24
+     ],
+     "look": [
+      0,
+      5.2,
+      -6
+     ],
+     "to": [
+      0,
+      4,
+      31
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -2,3 +2,6 @@ output/
 models/
 footage/
 __pycache__/
+studio/node_modules/
+__pycache__/
+models

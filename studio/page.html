@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:Anton;src:url(/fonts/Anton-Regular.ttf)}
+@font-face{font-family:Archivo;src:url(/fonts/ArchivoBlack-Regular.ttf)}
+@font-face{font-family:Courier2;src:url(/studio/node_modules/@fontsource/courier-prime/files/courier-prime-latin-700-normal.woff2)}
+body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/studio/node_modules/three/build/three.module.js","three/addons/":"/studio/node_modules/three/examples/jsm/",
+"d3-geo":"/studio/node_modules/d3-geo/src/index.js","d3-array":"/studio/node_modules/d3-array/src/index.js","internmap":"/studio/node_modules/internmap/src/index.js"}}</script>
+<canvas id="gl" width="1080" height="1920"></canvas><canvas id="c2" width="1080" height="1920"></canvas>
+<script src="/studio/node_modules/topojson-client/dist/topojson-client.min.js"></script>
+<script type="module">
+import {makeTown} from '/studio/town.js'; import {makePaper} from '/studio/paper.js';
+await Promise.all(['Anton','Archivo','Courier2'].map(f=>document.fonts.load('80px '+f)));
+let shot=null;
+window.start=async(spec,secs)=>{ shot = spec.town? makeTown(document.getElementById('gl'),spec.town,secs) : await makePaper(document.getElementById('c2'),spec.paper,secs); };
+window.frame=(t)=>shot(t).toDataURL('image/jpeg',.92).slice(23);
+window.ready=true;
+</script>

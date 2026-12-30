@@ -85,9 +85,32 @@ def find_clip(query, need, used, key):
         return v, f["link"]
     return None, None
 
+def drawn(ln):
+    """Shots drawn by the studio: 'town' (3D) or 'paper' (moving graphic). A list splits the line evenly."""
+    k = "town" if "town" in ln else "paper" if "paper" in ln else None
+    if not k: return []
+    v = ln[k] if isinstance(ln[k], list) else [ln[k]]
+    return [{k: x} for x in v]
+
+def draw(story, work):
+    """Renders every drawn shot, two at a time."""
+    jobs = []
+    for i, ln in enumerate(story["lines"]):
+        f0, f1 = round(ln["start"] * FPS), round(ln["end"] * FPS); shots = drawn(ln)
+        for j, sh in enumerate(shots):
+            a, b = f0 + (f1 - f0) * j // len(shots), f0 + (f1 - f0) * (j + 1) // len(shots)
+            jobs.append([sh, (b - a) / FPS, str(work / f"s{i:02d}{'abcdefgh'[j]}.mp4")])
+    if not jobs: return
+    jobs.sort(key=lambda j: -j[1]); procs = []
+    for n in range(2):
+        f = work / f"jobs{n}.json"; f.write_text(json.dumps(jobs[n::2]))
+        procs.append(subprocess.Popen([sys.executable, str(ROOT / "studio" / "render.py"), str(f)]))
+    if any([p.wait() for p in procs]): sys.exit("Drawing failed")
+
 def gather(story, work):
     used, credits, key = set(), [], pexels_key()
     for i, ln in enumerate(story["lines"]):
+        if drawn(ln): continue
         if ln.get("url"):
             p = ROOT / "footage" / re.sub(r"[^A-Za-z0-9._-]", "_", ln["url"].split("//")[-1])[-90:]
             if not p.exists():
@@ -115,6 +138,7 @@ def clip_length(path):
 
 def check_moves(ln, i):
     """Refuse still pictures: the part of the clip that is used must actually move."""
+    if drawn(ln): return
     p = subprocess.run([ffmpeg(), "-hide_banner", "-ss", str(ln.get("from", 0)), "-t", str(ln["end"] - ln["start"]), "-i", str(ln["file"]),
                         "-an", "-vf", "scale=320:-2,freezedetect=n=0.0005:d=1.2", "-f", "null", "-"], capture_output=True, text=True)
     if "freeze_start" in p.stderr: return f"line {i+1}: the clip looks frozen"
@@ -184,14 +208,21 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("story"); ap.add_argument("--voice-only", action="store_true")
     a = ap.parse_args(); src = Path(a.story).resolve(); story = json.loads(src.read_text(encoding="utf-8"))
     name = src.stem; out = ROOT / "output"; work = out / name; work.mkdir(parents=True, exist_ok=True)
-    print("1/4 Voice"); audio, sr, total = speak(story); sf.write(work / "voice.wav", audio, sr)
+    print("1/4 Voice"); audio, sr, total = speak(story)
+    if story.get("mood"):
+        sys.path.insert(0, str(ROOT / "studio")); import sound
+        audio = sound.mix(audio, sr, story)
+    sf.write(work / "voice.wav", audio, sr)
     print(f"    {total:.1f} seconds" + ("" if total >= 61 else "  (under 61s: too short for TikTok Creator Rewards)"))
     if a.voice_only: return print("Listen:", work / "voice.wav")
     print("2/4 Footage"); gather(story, work)
     problems = [x for x in (check_moves(ln, i) for i, ln in enumerate(story["lines"])) if x]
     if total < story.get("min_seconds", 61): problems.append(f"only {total:.1f}s long")
-    print("3/4 Cutting clips"); listing = ""
+    print("3/4 Drawing and cutting"); draw(story, work); listing = ""
     for i, ln in enumerate(story["lines"]):
+        if drawn(ln):
+            for j in range(len(drawn(ln))): listing += f"file 's{i:02d}{'abcdefgh'[j]}.mp4'\n"
+            continue
         cut(ln, i, work / f"s{i:02d}.mp4"); listing += f"file 's{i:02d}.mp4'\n"
     (work / "list.txt").write_text(listing); captions(story, work / "captions.ass")
     print("4/4 Captions and sound"); rel = f"output/{name}"
@@ -203,9 +234,9 @@ def main():
     pick = "+".join(f"eq(n\\,{int(t*FPS)})" for t in times); rows = -(-n // 6)
     run(["-i", final, "-vf", f"select='{pick}',scale=270:-1,tile=6x{rows}", "-frames:v", 1, "-fps_mode", "vfr", f"output/{name}.jpg"])
     (out / f"{name}.json").write_text(json.dumps({"video": f"{name}.mp4", "seconds": round(clip_length(ROOT / final), 1),
-        "megabytes": round((ROOT / final).stat().st_size / 1e6, 1), "problems": problems}, indent=1))
+        "megabytes": round((ROOT / final).stat().st_size / 1e6, 1), "problems": problems, "title": story.get("title", ""), "caption": story.get("caption", "")}, indent=1))
     print("Problems:", problems or "none")
-    for f in work.glob("s*.mp4"): f.unlink()
+    for f in [*work.glob("s*.mp4"), *work.glob("jobs*.json")]: f.unlink()
     print("Done:", out / f"{name}.mp4")
 
 if __name__ == "__main__": main()

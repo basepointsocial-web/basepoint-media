@@ -1,0 +1,847 @@
+{
+ "title": "In this town, Wi-Fi was off limits (real place)",
+ "caption": "How long would you last? #inthistown #westvirginia #truestory",
+ "series": "In this town, but real",
+ "trend": "In this town",
+ "voice": {
+  "am_puck": 70,
+  "am_michael": 30
+ },
+ "speed": 1.12,
+ "accent": "#C79BFF",
+ "font": "Archivo Black",
+ "mood": "town",
+ "min_seconds": 35,
+ "sources": [
+  "https://en.wikipedia.org/wiki/United_States_National_Radio_Quiet_Zone",
+  "https://www.foxnews.com/travel/government-lifts-wi-fi-ban-secretive-quiet-zone-amid-observatory-tourism",
+  "https://wvexplorer.com/travel/communities/regions/national-radio-quiet-zone/"
+ ],
+ "lines": [
+  {
+   "say": "In this town, Wi-Fi was off limits.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "telescope",
+      0,
+      -20,
+      {}
+     ],
+     [
+      "forest",
+      0,
+      -34,
+      {
+       "w": 70
+      }
+     ],
+     [
+      "sign",
+      0,
+      0.6,
+      {
+       "text": "NO WI-FI",
+       "w": 3,
+       "h": 1.2,
+       "y": 3.3,
+       "bg": "#C8372D",
+       "fg": "#F3EEE2"
+      }
+     ]
+    ],
+    "people": [
+     [
+      0,
+      2.8,
+      {
+       "look": "inspector",
+       "act": "panic"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.7,
+      12
+     ],
+     "look": [
+      0,
+      2.5,
+      0
+     ],
+     "to": [
+      0,
+      2.6,
+      10.6
+     ]
+    }
+   }
+  },
+  {
+   "say": "No cell signal either. Even microwaves were a problem.",
+   "town": [
+    {
+     "set": "day",
+     "props": [
+      [
+       "phone",
+       0,
+       0,
+       {
+        "y": 2.5,
+        "text": "NO|SIGNAL"
+       }
+      ],
+      [
+       "forest",
+       0,
+       -34,
+       {
+        "w": 70
+       }
+      ]
+     ],
+     "people": [
+      [
+       1.5,
+       -0.6,
+       {
+        "look": "inspector",
+        "act": "up"
+       }
+      ]
+     ],
+     "cam": {
+      "from": [
+       0,
+       2.5,
+       9.5
+      ],
+      "look": [
+       0.2,
+       1.9,
+       0
+      ]
+     }
+    },
+    {
+     "set": "room",
+     "props": [
+      [
+       "wall",
+       0,
+       -3.4,
+       {}
+      ],
+      [
+       "desk",
+       0,
+       0,
+       {}
+      ],
+      [
+       "microwave",
+       0,
+       0,
+       {
+        "y": 1.3,
+        "on": 1
+       }
+      ],
+      [
+       "waves",
+       0,
+       0.4,
+       {
+        "y": 2.2,
+        "r": 2.4
+       }
+      ]
+     ],
+     "people": [
+      [
+       1.55,
+       -1,
+       {
+        "seed": 7,
+        "act": "shock"
+       }
+      ]
+     ],
+     "cam": {
+      "from": [
+       0,
+       2.8,
+       11.4
+      ],
+      "look": [
+       0,
+       1.9,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "say": "Because of the neighbor.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "telescope",
+      0,
+      -20,
+      {}
+     ],
+     [
+      "forest",
+      0,
+      -34,
+      {
+       "w": 70
+      }
+     ]
+    ],
+    "people": [
+     [
+      0,
+      3,
+      {
+       "look": "inspector",
+       "act": "idle",
+       "face": 180
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2,
+      8
+     ],
+     "look": [
+      0,
+      1.6,
+      0
+     ],
+     "to": [
+      0,
+      3.6,
+      15
+     ],
+     "look2": [
+      0,
+      8.4,
+      -18
+     ]
+    },
+    "pause": 0.4
+   }
+  },
+  {
+   "say": "That's the biggest telescope of its kind on Earth. But it doesn't look at space. It listens.",
+   "town": {
+    "set": "night",
+    "props": [
+     [
+      "telescope",
+      0,
+      -22,
+      {}
+     ],
+     [
+      "waves",
+      0,
+      -20,
+      {
+       "y": 17,
+       "r": 7
+      }
+     ],
+     [
+      "forest",
+      0,
+      -34,
+      {
+       "w": 70
+      }
+     ]
+    ],
+    "people": [
+     [
+      -0.8,
+      3,
+      {
+       "look": "inspector",
+       "act": "up",
+       "face": 170
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.8,
+      14
+     ],
+     "look": [
+      0,
+      7.2,
+      -16
+     ],
+     "to": [
+      0,
+      3,
+      11
+     ]
+    }
+   }
+  },
+  {
+   "say": "And the signals it hears are so faint that your phone would drown them out.",
+   "town": {
+    "set": "night",
+    "props": [
+     [
+      "phone",
+      0,
+      0,
+      {
+       "y": 2.5,
+       "text": "HELLO|HELLO|HELLO",
+       "bg": "#2f6fb3",
+       "buzz": 1
+      }
+     ],
+     [
+      "waves",
+      0,
+      -0.5,
+      {
+       "y": 2.5,
+       "r": 4.5,
+       "c": "#5AD1FF"
+      }
+     ],
+     [
+      "telescope",
+      0,
+      -34,
+      {}
+     ]
+    ],
+    "people": [],
+    "cam": {
+     "from": [
+      0,
+      2.7,
+      11
+     ],
+     "look": [
+      0,
+      2.2,
+      0
+     ],
+     "to": [
+      0,
+      2.7,
+      9.2
+     ]
+    }
+   }
+  },
+  {
+   "say": "So there were rules. And people whose job was finding hidden Wi-Fi.",
+   "town": {
+    "set": "dusk",
+    "props": [
+     [
+      "house",
+      -2.4,
+      -4,
+      {}
+     ],
+     [
+      "house",
+      2.4,
+      -4,
+      {}
+     ],
+     [
+      "waves",
+      2.4,
+      -3,
+      {
+       "y": 2.6,
+       "r": 2.6
+      }
+     ]
+    ],
+    "people": [
+     [
+      -2.8,
+      2.6,
+      {
+       "seed": 33,
+       "act": "point",
+       "coat": "#28324a",
+       "hat": "#F3EEE2",
+       "face": 60,
+       "to": [
+        -0.6,
+        2.2
+       ],
+       "arrive": 2.2
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.7,
+      12.5
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ],
+     "to": [
+      0,
+      2.5,
+      10.5
+     ]
+    }
+   }
+  },
+  {
+   "say": "Right next to the telescope, only certain diesel trucks could drive.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "telescope",
+      0,
+      -20,
+      {}
+     ],
+     [
+      "road",
+      0,
+      0,
+      {
+       "w": 3
+      }
+     ],
+     [
+      "car",
+      0,
+      -6,
+      {
+       "c": "#f4f6f8",
+       "move": [
+        0,
+        5
+       ]
+      }
+     ]
+    ],
+    "people": [
+     [
+      2.1,
+      0.4,
+      {
+       "look": "inspector",
+       "act": "wave"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      -0.4,
+      3,
+      13
+     ],
+     "look": [
+      0.2,
+      2.4,
+      -4
+     ]
+    }
+   }
+  },
+  {
+   "say": "People moved there on purpose. For the quiet.",
+   "town": {
+    "set": "dusk",
+    "props": [
+     [
+      "house",
+      0,
+      -5,
+      {
+       "c": "#7ba05b"
+      }
+     ],
+     [
+      "forest",
+      0,
+      -18,
+      {
+       "w": 44
+      }
+     ]
+    ],
+    "people": [
+     [
+      -1,
+      1.6,
+      {
+       "seed": 11,
+       "act": "idle"
+      }
+     ],
+     [
+      1,
+      1.6,
+      {
+       "look": "elder",
+       "act": "read"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.4,
+      12
+     ],
+     "look": [
+      0,
+      1.6,
+      0
+     ],
+     "to": [
+      0,
+      2.4,
+      10.8
+     ]
+    }
+   }
+  },
+  {
+   "say": "And then the quietest town in America met the group chat.",
+   "town": {
+    "set": "dusk",
+    "props": [
+     [
+      "phone",
+      0,
+      0.6,
+      {
+       "y": 2.7,
+       "text": "127 NEW|MESSAGES",
+       "bg": "#3d8b5f",
+       "buzz": 1,
+       "size": 0.9
+      }
+     ]
+    ],
+    "people": [
+     [
+      -1.45,
+      -0.6,
+      {
+       "seed": 14,
+       "act": "jump"
+      }
+     ],
+     [
+      1.45,
+      -0.6,
+      {
+       "seed": 16,
+       "act": "jump"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.6,
+      12
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ],
+     "to": [
+      0,
+      2.5,
+      10.8
+     ]
+    }
+   }
+  },
+  {
+   "say": "People got Wi-Fi anyway. So many that the observatory eased off.",
+   "town": {
+    "set": "night",
+    "props": [
+     [
+      "house",
+      -3.2,
+      -4,
+      {
+       "glow": 1
+      }
+     ],
+     [
+      "house",
+      0,
+      -7,
+      {
+       "glow": 1
+      }
+     ],
+     [
+      "house",
+      3.2,
+      -4,
+      {
+       "glow": 1
+      }
+     ],
+     [
+      "waves",
+      -3.2,
+      -3,
+      {
+       "y": 3.4,
+       "r": 2
+      }
+     ],
+     [
+      "waves",
+      0,
+      -6,
+      {
+       "y": 3.6,
+       "r": 2.2
+      }
+     ],
+     [
+      "waves",
+      3.2,
+      -3,
+      {
+       "y": 3.4,
+       "r": 2
+      }
+     ]
+    ],
+    "people": [
+     [
+      -1,
+      2.2,
+      {
+       "seed": 33,
+       "act": "shrug",
+       "coat": "#28324a",
+       "hat": "#F3EEE2"
+      }
+     ],
+     [
+      1,
+      2.2,
+      {
+       "look": "inspector",
+       "act": "talk"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      3.2,
+      14
+     ],
+     "look": [
+      0,
+      2.4,
+      0
+     ],
+     "to": [
+      0,
+      3,
+      12.4
+     ]
+    }
+   }
+  },
+  {
+   "say": "In twenty twenty-five, one kind of Wi-Fi was finally allowed.",
+   "paper": {
+    "type": "doc",
+    "title": "QUIET ZONE UPDATE",
+    "lines": [
+     "Wi-Fi near the dish:",
+     "2.4 GHz only."
+    ],
+    "mark": 1,
+    "gap": 190,
+    "stamp": "ALLOWED",
+    "bg": "#31485a"
+   }
+  },
+  {
+   "say": "This is a real place. Green Bank, West Virginia.",
+   "paper": {
+    "type": "map",
+    "center": [
+     [
+      -84,
+      36
+     ],
+     [
+      -79.9,
+      38
+     ]
+    ],
+    "zoom": [
+     900,
+     3200
+    ],
+    "pins": [
+     [
+      -79.83,
+      38.43,
+      "GREEN BANK",
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "say": "They built a machine that can hear across the universe. And it lost to people who wanted to watch videos.",
+   "town": {
+    "set": "night",
+    "props": [
+     [
+      "telescope",
+      0,
+      -20,
+      {}
+     ],
+     [
+      "forest",
+      0,
+      -34,
+      {
+       "w": 70
+      }
+     ]
+    ],
+    "people": [
+     [
+      0,
+      3,
+      {
+       "look": "inspector",
+       "act": "talk"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.3,
+      9.4
+     ],
+     "look": [
+      0,
+      1.7,
+      2
+     ],
+     "to": [
+      0,
+      3,
+      14
+     ],
+     "look2": [
+      0,
+      6.5,
+      -14
+     ]
+    }
+   }
+  },
+  {
+   "say": "Because in this town, Wi-Fi was off limits.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "telescope",
+      0,
+      -20,
+      {}
+     ],
+     [
+      "forest",
+      0,
+      -34,
+      {
+       "w": 70
+      }
+     ],
+     [
+      "sign",
+      0,
+      0.6,
+      {
+       "text": "NO WI-FI",
+       "w": 3,
+       "h": 1.2,
+       "y": 3.3,
+       "bg": "#C8372D",
+       "fg": "#F3EEE2"
+      }
+     ]
+    ],
+    "people": [
+     [
+      0,
+      2.8,
+      {
+       "look": "inspector",
+       "act": "shrug"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.6,
+      10.6
+     ],
+     "look": [
+      0,
+      2.5,
+      0
+     ],
+     "to": [
+      0,
+      2.7,
+      12
+     ]
+    }
+   }
+  }
+ ]
+}
