@@ -826,7 +826,8 @@
       0.3
      ]
     ]
-   }
+   },
+   "speak": "This is a real place. Mon-oh-why, Nebraska."
   },
   {
    "say": "And here's what I think. A town isn't how many people live there.",
@@ -997,5 +998,5 @@
    }
   }
  ],
- "build": 5
+ "build": 7
 }

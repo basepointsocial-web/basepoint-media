@@ -6,16 +6,16 @@
 
 | Date | Video | Series | Title | Caption | State |
 |---|---|---|---|---|---|
-| Wed Jan 6 | town-one-building | In this town, but real | In this town, everybody lives in ONE building (real place) | Would you live here? This one is real. #inthistown #alaska #truestory | made |
-| Fri Jan 8 | pepsi-jet | The Loophole Files | He tried to buy a fighter jet with Pepsi points | Would you have sent the check? #truestory #history #business | made |
-| Sun Jan 10 | town-no-dying | In this town, but real | In this town, it's illegal to die (real place, sort of) | The internet got this one wrong. #inthistown #svalbard #truestory | made |
-| Wed Jan 13 | lottery-14-times | The Loophole Files | He won the lottery 14 times. Legally. | It was just math. #truestory #math #lottery | made |
-| Fri Jan 15 | town-of-the-dead | In this town, but real | In this town, almost everybody is dead (real place) | The motto is real. #inthistown #california #truestory | made |
-| Wed Jan 20 | unlimited-ticket | The Loophole Files | He bought unlimited first class flights for life | Where would you go first? #truestory #travel #business | made |
-| Fri Jan 22 | town-one-person | In this town, but real | In this town, everybody is the mayor (real place) | Population: 1. Would you stay? #inthistown #nebraska #truestory | made |
-| Wed Jan 27 | emu-war | The Loophole Files | The army that lost to birds | They came back and tried again. #truestory #history #australia | made |
-| Fri Jan 29 | town-no-wifi | In this town, but real | In this town, Wi-Fi was off limits (real place) | How long would you last? #inthistown #westvirginia #truestory | made |
-| Sun Jan 31 | fake-country | The Loophole Files | He sold land in a country that didn't exist | What was the first red flag? #truestory #history #scam | made |
+| Wed Jan 6 | town-one-building | In this town, but real | In this town, everybody lives in ONE building (real place) | Would you live here? This one is real. #inthistown #alaska #truestory | checked |
+| Fri Jan 8 | pepsi-jet | The Loophole Files | He tried to buy a fighter jet with Pepsi points | Would you have sent the check? #truestory #history #business | checked |
+| Sun Jan 10 | town-no-dying | In this town, but real | In this town, it's illegal to die (real place, sort of) | The internet got this one wrong. #inthistown #svalbard #truestory | checked |
+| Wed Jan 13 | lottery-14-times | The Loophole Files | He won the lottery 14 times. Legally. | It was just math. #truestory #math #lottery | checked |
+| Fri Jan 15 | town-of-the-dead | In this town, but real | In this town, almost everybody is dead (real place) | The motto is real. #inthistown #california #truestory | checked |
+| Wed Jan 20 | unlimited-ticket | The Loophole Files | He bought unlimited first class flights for life | Where would you go first? #truestory #travel #business | checked |
+| Fri Jan 22 | town-one-person | In this town, but real | In this town, everybody is the mayor (real place) | Population: 1. Would you stay? #inthistown #nebraska #truestory | checked |
+| Wed Jan 27 | emu-war | The Loophole Files | The army that lost to birds | They came back and tried again. #truestory #history #australia | checked |
+| Fri Jan 29 | town-no-wifi | In this town, but real | In this town, Wi-Fi was off limits (real place) | How long would you last? #inthistown #westvirginia #truestory | checked |
+| Sun Jan 31 | fake-country | The Loophole Files | He sold land in a country that didn't exist | What was the first red flag? #truestory #history #scam | checked |
 
 ## February 2027 (ideas, not fact-checked)
 

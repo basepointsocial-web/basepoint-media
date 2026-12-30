@@ -510,7 +510,8 @@
       0.3
      ]
     ]
-   }
+   },
+   "speak": "This is a real place. Coal-muh, California."
   },
   {
    "say": "And the people who live there have a motto. It's great to be alive in Colma.",
@@ -579,7 +580,8 @@
       11
      ]
     }
-   }
+   },
+   "speak": "And the people who live there have a motto. It's great to be alive in Coal-muh."
   },
   {
    "say": "Which is the best attitude I've ever heard. You're outnumbered a thousand to one, and you make a joke.",
@@ -691,5 +693,5 @@
    }
   }
  ],
- "build": 5
+ "build": 7
 }

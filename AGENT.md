@@ -82,3 +82,5 @@ A line has `url` (stock clip), `paper` or `town`. A list of shots splits the lin
 One month = 10 videos = 20 posts (each video on YouTube and TikTok). `LIBRARY.md` holds one table per month: date, video, series, length, title, caption, state (idea, made, checked, scheduled, posted).
 - Half Loophole Files, half In this town. Never the same series three times in a row.
 - Only `checked` videos can be scheduled.
+- Say names right: look up how a place or person is pronounced and use `speak` on that line. The voice check shows how each name was heard.
+- `check-voices.txt`: list video names there and push to run the voice check again without rebuilding.
