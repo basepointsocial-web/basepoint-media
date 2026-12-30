@@ -1,0 +1,33 @@
+# Post library
+
+20 posts a month: 10 videos, each on YouTube (4 PM) and TikTok (6 PM), America/Phoenix. Nothing is scheduled until STATUS.md says APPROVED.
+
+## January 2027
+
+| Date | Video | Series | Title | Caption | State |
+|---|---|---|---|---|---|
+| Wed Jan 6 | town-one-building | In this town, but real | In this town, everybody lives in ONE building (real place) | Would you live here? This one is real. #inthistown #alaska #truestory | made |
+| Fri Jan 8 | pepsi-jet | The Loophole Files | He tried to buy a fighter jet with Pepsi points | Would you have sent the check? #truestory #history #business | made |
+| Sun Jan 10 | town-no-dying | In this town, but real | In this town, it's illegal to die (real place, sort of) | The internet got this one wrong. #inthistown #svalbard #truestory | made |
+| Wed Jan 13 | lottery-14-times | The Loophole Files | He won the lottery 14 times. Legally. | It was just math. #truestory #math #lottery | made |
+| Fri Jan 15 | town-of-the-dead | In this town, but real | In this town, almost everybody is dead (real place) | The motto is real. #inthistown #california #truestory | made |
+| Wed Jan 20 | unlimited-ticket | The Loophole Files | He bought unlimited first class flights for life | Where would you go first? #truestory #travel #business | made |
+| Fri Jan 22 | town-one-person | In this town, but real | In this town, everybody is the mayor (real place) | Population: 1. Would you stay? #inthistown #nebraska #truestory | made |
+| Wed Jan 27 | emu-war | The Loophole Files | The army that lost to birds | They came back and tried again. #truestory #history #australia | made |
+| Fri Jan 29 | town-no-wifi | In this town, but real | In this town, Wi-Fi was off limits (real place) | How long would you last? #inthistown #westvirginia #truestory | made |
+| Sun Jan 31 | fake-country | The Loophole Files | He sold land in a country that didn't exist | What was the first red flag? #truestory #history #scam | made |
+
+## February 2027 (ideas, not fact-checked)
+
+| Slot | Video | Series |
+|---|---|---|
+| 1 | In this town, everybody lives underground (Coober Pedy, Australia) | In this town |
+| 2 | The vacuum company that gave away flights (Hoover) | Loophole Files |
+| 3 | In this town, the ground has been on fire for decades (Centralia, Pennsylvania) | In this town |
+| 4 | The pudding cups that bought a million air miles | Loophole Files |
+| 5 | In this town, the border runs through your house (Baarle) | In this town |
+| 6 | The man who sold the Eiffel Tower | Loophole Files |
+| 7 | In this town, there are no roads (Giethoorn, Netherlands) | In this town |
+| 8 | The rigged fast food prize game | Loophole Files |
+| 9 | In this town, the mail still comes by mule (Supai, Arizona) | In this town |
+| 10 | The salad oil tanks full of water | Loophole Files |

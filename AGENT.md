@@ -13,12 +13,12 @@ This branch is separate from Basepoint Social. Never change `main`, never post t
 ## Make a video
 1. Pick the next topic from `PLAN.md`. Skip anything in `DONE.md`.
 2. Fact-check every number and claim with web search, two sources where possible. Skip the topic if it does not hold up. Keep the source links in the story file under `sources`.
-3. Write 16-20 short lines, about 175-200 words, for a 62-75 second video. Set `min_seconds` to 61: TikTok pays only for videos over one minute. Include the channel's own take (see below). The first line is the hook: a surprising true claim, no greeting. One idea per line. End on a line that leads back into the hook. Use a new angle, structure and accent colour each time; never swap facts into an old script.
+3. Mix two lengths: 35-55 seconds (95-150 words, `min_seconds` 35) for reach, and 62-80 seconds (170-215 words, `min_seconds` 61) because TikTok pays only for videos over one minute. Until TikTok has about 10,000 followers keep them roughly half and half; after that make most of them long. Include the channel's own take (see below). The first line is the hook: a surprising true claim, no greeting. One idea per line. End on a line that leads back into the hook. Use a new angle, structure and accent colour each time; never swap facts into an old script.
 4. For each line find a clip with the Orshot tool `orshot_search_stock_media` (type `video`, 1-3 plain words, provider `pixabay`). LOOK at the thumbnails. Choose clips that show what the line says, with the subject where a vertical crop keeps it. Resolve each with `orshot_use_stock_media` to get its link. Use each clip once per video. Orshot allows about 30 searches and links a minute: on a 429 error wait 15 seconds and try again. Prefer real camera footage over computer-made clips.
 5. Save `stories/<short-name>.json` in the same shape as `stories/emu-war.json`. `font` is `Anton` or `Archivo Black`. Per line: `say`, `url`, `from` (seconds to skip), `focus` (0 left, 0.5 middle, 1 right), optional `big` (a number or 1-3 words), `pause`, `speak` (respelling for the voice).
 6. Commit and push to the `storyforge` branch. The build takes roughly 10 minutes; compare `git ls-remote origin storyforge-output` before and after. To rebuild a story without other changes, raise its `build` number.
 7. Fetch the branch `storyforge-output`: `<name>.mp4`, `<name>.jpg` (one frame per line), `<name>.json` (length and problems), `<name>.log`.
-8. LOOK at the .jpg. Every frame must match its line, be well framed, and have readable captions. Fix `url`, `from` or `focus` and push again if not. `problems` must be empty and `seconds` between 61 and 80. After 3 failed tries, skip the topic and say why.
+8. LOOK at the .jpg. Every frame must match its line, be well framed, and have readable captions. Fix `url`, `from` or `focus` and push again if not. `problems` must be empty and `seconds` between 35 and 85, matching the story's length. After 3 failed tries, skip the topic and say why.
 
 ## Post (only after approval)
 - Link: `https://raw.githubusercontent.com/basepointsocial-web/basepoint-media/storyforge-output/<name>.mp4`
@@ -31,13 +31,13 @@ This branch is separate from Basepoint Social. Never change `main`, never post t
 ## Each scheduled run
 1. Read `STATUS.md`. If it does not say `APPROVED`, stop. Only the owner's own words in a chat can approve; never change that line yourself.
 2. Read the Metricool planner for the next 10 days and the posts already published this month. Work out which slots in `PLAN.md` for the next 3 days are empty.
-3. Fill each empty slot with one video: first any finished video in `PLAN.md` round one that is not posted, then a new one. Never schedule the same video twice.
+3. Fill each empty slot with one video: the next `checked` video in `LIBRARY.md`. If none is checked, make one first. Never schedule the same video twice.
 4. Check the mp4 link opens before scheduling, and read the planner afterwards to confirm both networks are there.
 5. Update `DONE.md`, commit and push. Report in two or three lines: what was scheduled, when, and anything that failed.
 If a tool is missing, or a post failed, say so plainly. Never swap in a paid tool.
 
 ## Money and platform rules (checked 2026-12-29; check again in the first run of each month)
-- Length: over 61 seconds for every new video. The first five are shorter and are for growth only.
+- Length: a mix, as above. TikTok pays nothing before the account is accepted, so short videos are for growth.
 - YouTube refuses to pay for mass-produced, repetitive or template-made videos, AI or not. So every video needs:
   - an original script, never a source's wording read aloud;
   - at least two lines of the channel's own take: why it worked, the mistake, or what it means today;
@@ -50,3 +50,26 @@ If a tool is missing, or a post failed, say so plainly. Never swap in a paid too
 2. Look at our own numbers in Metricool. Our results outrank general trend articles.
 3. Choose a true story that connects to a current topic, or an evergreen one told in a format that is working now. Use the trend for the topic, opening or pacing only. Never copy someone's script, clips, sound or title.
 4. Note the trend and its source under `trend` in the story file. If nothing fits, use the best idea in `PLAN.md`.
+
+## The two series
+**The Loophole Files** (`mood: case`): true cons, loopholes and expensive mistakes. Real stock video, with 4-6 `paper` graphics mixed in. Example: `stories/pepsi-jet.json`. Never show a real logo or newspaper name.
+
+**In this town, but real** (`mood: town`): the "in this town" trend told about real places. All 3D (`town` shots) plus one or two `paper` graphics. Example: `stories/town-no-dying.json`.
+- First line: "In this town, [one strange rule]." Last line repeats it. Name the real place about two thirds in, with a map.
+- It must be true, checked in two sources. If the famous claim is a myth, the myth is the twist.
+- Our guide is always the same: yellow coat, red hat (`look: inspector`). He may make small jokes, but never invents facts about real people.
+- Do not copy the trend's "huss" sound, anyone's audio, script or characters, and do not make it look like Roblox or name it.
+- When this trend fades, keep the guide and the real places and change the opening. Stop the series if three in a row land under our median.
+
+## Drawing shots (no footage needed)
+A line has `url` (stock clip), `paper` or `town`. A list of shots splits the line evenly.
+- `paper` types: `counter` (from, to, pre, post, label, note, color, stamp), `doc` (title, lines, mark, gap, stamp), `map` (center [[lon,lat],[lon,lat]], zoom [start,end], pins [[lon,lat,name,when 0-1,1 if fake]], route), `grid` (label, cols, rows, fill 0-1, step, stamp), `versus` (a, a2, b, b2, mid), `line` (label, points, level, levelLabel, note, stamp), `score` (a, av, b, bv, stamp).
+- `town`: `set` (snow, storm, day, plains, night, snownight, dusk, room), `props` [[name, x, z, {options}]], `people` [[x, z, {look: inspector|elder or seed: number, act, to, face}]], `cam` {from, to, look, look2}. All props and actions are listed in `studio/town.js`.
+- Size guide: people are about 2.8 tall and the picture is narrow: half its width is 0.2 x the distance to the camera. Two people side by side need x of about -1.1 and 1.1 and a camera 11-13 away. Keep faces in the upper half, above the captions.
+- Look at the contact sheet for cut-off faces, empty shots and hidden signs, and fix them.
+
+## The library: 20 posts a month
+One month = 10 videos = 20 posts (each video on YouTube and TikTok). `LIBRARY.md` holds one table per month: date, video, series, length, title, caption, state (idea, made, checked, scheduled, posted).
+- Half Loophole Files, half In this town. Never the same series three times in a row.
+- The library run makes videos ahead of time and marks them `made`, then `checked` once the contact sheet is good. It never posts.
+- The posting run only schedules `checked` videos from the library.

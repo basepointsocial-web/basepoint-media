@@ -5,3 +5,4 @@ __pycache__/
 studio/node_modules/
 __pycache__/
 models
+*.whl
