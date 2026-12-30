@@ -1,0 +1,24 @@
+name: Check voices
+# Listens to the finished videos again without rebuilding them. Runs when check-voices.txt changes.
+on:
+  push:
+    branches: [storyforge]
+    paths: ["check-voices.txt"]
+permissions:
+  contents: write
+concurrency: storyforge
+jobs:
+  listen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q faster-whisper soundfile
+      - run: |
+          git config --global user.name "github-actions"
+          git config --global user.email "github-actions@users.noreply.github.com"
+          git clone -q --depth 1 -b storyforge-output "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" output
+          for n in $(cat check-voices.txt); do python studio/listen.py "$n" 2>&1 | tee -a "output/$n.log" || true; done
+          cd output && git add -A && git commit -qm "Voice check" && git push -q origin HEAD:storyforge-output
