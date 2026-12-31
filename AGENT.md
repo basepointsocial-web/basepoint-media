@@ -23,7 +23,7 @@ This branch is separate from Basepoint Social. Never change `main`, never post t
 ## Post (only after approval)
 - Link: `https://raw.githubusercontent.com/basepointsocial-web/basepoint-media/storyforge-output/<name>.mp4`
 - Metricool `createScheduledPost`, blogId `9408620`, timezone America/Phoenix, `autoPublish: true`, networks tiktok and youtube.
-- `tiktokData`: `isAigc: true`, `privacyOption: PUBLIC_TO_EVERYONE`. `youtubeData`: `type: short`, `privacy: public`, `madeForKids: false`, `isAiGeneratedContent: true`, a title under 70 characters.
+- `tiktokData`: `isAigc: true`, `privacyOption: PUBLIC_TO_EVERYONE`, and `title` (the video's title; without it Metricool refuses the post). `youtubeData`: `type: short`, `privacy: public`, `madeForKids: false`, `isAiGeneratedContent: true`, a title under 70 characters.
 - Metricool's free plan allows 20 published posts a month, reset on the 1st. A post may count once per network, so check the planner first. Never go over; tell the owner when the limit is near.
 - Use the times in `PLAN.md`. Add the video to `DONE.md` with date, links and sources, then push.
 - Before writing new ones, check how the last posts did and lean toward what worked.

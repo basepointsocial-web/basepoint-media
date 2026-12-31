@@ -1,14 +1,14 @@
 # Post library
 
-20 posts a month: 10 videos, each on YouTube (4 PM) and TikTok (6 PM), America/Phoenix. Nothing is scheduled until STATUS.md says APPROVED.
+20 posts a month: 10 videos, each on YouTube (4 PM) and TikTok (6 PM), America/Phoenix. Approved 2026-12-30. The planner is the truth, not this table.
 
 ## January 2027
 
 | Date | Video | Series | Title | Caption | State |
 |---|---|---|---|---|---|
-| Wed Jan 6 | town-one-building | In this town, but real | In this town, everybody lives in ONE building (real place) | Would you live here? This one is real. #inthistown #alaska #truestory | checked |
-| Fri Jan 8 | pepsi-jet | The Loophole Files | He tried to buy a fighter jet with Pepsi points | Would you have sent the check? #truestory #history #business | checked |
-| Sun Jan 10 | town-no-dying | In this town, but real | In this town, it's illegal to die (real place, sort of) | The internet got this one wrong. #inthistown #svalbard #truestory | checked |
+| Wed Jan 6 | town-one-building | In this town, but real | In this town, everybody lives in ONE building (real place) | Would you live here? This one is real. #inthistown #alaska #truestory | scheduled |
+| Fri Jan 8 | pepsi-jet | The Loophole Files | He tried to buy a fighter jet with Pepsi points | Would you have sent the check? #truestory #history #business | scheduled |
+| Sun Jan 10 | town-no-dying | In this town, but real | In this town, it's illegal to die (real place, sort of) | The internet got this one wrong. #inthistown #svalbard #truestory | scheduled |
 | Wed Jan 13 | lottery-14-times | The Loophole Files | He won the lottery 14 times. Legally. | It was just math. #truestory #math #lottery | checked |
 | Fri Jan 15 | town-of-the-dead | In this town, but real | In this town, almost everybody is dead (real place) | The motto is real. #inthistown #california #truestory | checked |
 | Wed Jan 20 | unlimited-ticket | The Loophole Files | He bought unlimited first class flights for life | Where would you go first? #truestory #travel #business | checked |
