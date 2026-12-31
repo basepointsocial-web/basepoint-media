@@ -13,19 +13,21 @@
 | Fri Jan 15 | town-of-the-dead | In this town, but real | In this town, almost everybody is dead (real place) | The motto is real. #inthistown #california #truestory | checked |
 | Wed Jan 20 | unlimited-ticket | The Loophole Files | He bought unlimited first class flights for life | Where would you go first? #truestory #travel #business | checked |
 | Fri Jan 22 | town-one-person | In this town, but real | In this town, everybody is the mayor (real place) | Population: 1. Would you stay? #inthistown #nebraska #truestory | checked |
-| Wed Jan 27 | emu-war | The Loophole Files | The army that lost to birds | They came back and tried again. #truestory #history #australia | checked |
+| Wed Jan 27 | emu-war | The Loophole Files | The army that lost to birds | They came back and tried again. #truestory #history #australia | made (rebuilt, check again) |
 | Fri Jan 29 | town-no-wifi | In this town, but real | In this town, Wi-Fi was off limits (real place) | How long would you last? #inthistown #westvirginia #truestory | checked |
-| Sun Jan 31 | fake-country | The Loophole Files | He sold land in a country that didn't exist | What was the first red flag? #truestory #history #scam | checked |
+| Sun Jan 31 | fake-country | The Loophole Files | He sold land in a country that didn't exist | What was the first red flag? #truestory #history #scam | made (rebuilt, check again) |
 
-## February 2027 (ideas, not fact-checked)
+## February 2027 (ideas unless marked made)
+
+`made` = fact-checked, built and looked at. The voice check has not run yet, so do not schedule until it has.
 
 | Slot | Video | Series |
 |---|---|---|
-| 1 | In this town, everybody lives underground (Coober Pedy, Australia) | In this town |
+| 1 | town-underground, 42 s, made: In this town, home is a hole in the ground (Coober Pedy) | In this town |
 | 2 | The vacuum company that gave away flights (Hoover) | Loophole Files |
-| 3 | In this town, the ground has been on fire for decades (Centralia, Pennsylvania) | In this town |
+| 3 | town-on-fire, 47 s, made: In this town, the ground is on fire (Centralia) | In this town |
 | 4 | The pudding cups that bought a million air miles | Loophole Files |
-| 5 | In this town, the border runs through your house (Baarle) | In this town |
+| 5 | town-two-countries, 61 s, made: In this town, your front door picks your country (Baarle) | In this town |
 | 6 | The man who sold the Eiffel Tower | Loophole Files |
 | 7 | In this town, there are no roads (Giethoorn, Netherlands) | In this town |
 | 8 | The rigged fast food prize game | Loophole Files |

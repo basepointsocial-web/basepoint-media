@@ -1,0 +1,795 @@
+{
+ "title": "In this town, the ground is on fire (real place)",
+ "caption": "Would you have stayed? #inthistown #pennsylvania #truestory",
+ "series": "In this town, but real",
+ "trend": "In this town",
+ "voice": {
+  "am_puck": 70,
+  "am_michael": 30
+ },
+ "mood": "town",
+ "speed": 1.06,
+ "accent": "#FF7A3D",
+ "font": "Anton",
+ "min_seconds": 35,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Centralia,_Pennsylvania",
+  "https://www.history.com/.amp/news/mine-fire-burning-more-50-years-ghost-town",
+  "https://accuweather.com/en/weather-news/centralia-pennsylvania-how-an-underground-mine-fire-turned-a-thriving-community-into-an-eerie-ghost-town/361488"
+ ],
+ "lines": [
+  {
+   "say": "In this town, the ground is on fire.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "crack",
+      0,
+      4,
+      {}
+     ],
+     [
+      "smoke",
+      -1.6,
+      -1,
+      {}
+     ],
+     [
+      "smoke",
+      1.8,
+      -4,
+      {}
+     ],
+     [
+      "house",
+      0,
+      -12,
+      {
+       "c": "#c9c3b4",
+       "glow": 0
+      }
+     ]
+    ],
+    "people": [
+     [
+      -1.5,
+      1.6,
+      {
+       "look": "inspector",
+       "act": "panic"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      3.6,
+      14
+     ],
+     "look": [
+      0,
+      2,
+      0
+     ],
+     "to": [
+      0,
+      3,
+      11.6
+     ]
+    },
+    "sky": "#b9bfc4",
+    "ground": "#7d8468"
+   }
+  },
+  {
+   "say": "Not the houses. The ground.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "ember",
+      0,
+      0,
+      {}
+     ],
+     [
+      "house",
+      -1.8,
+      -1,
+      {
+       "y": 7.35,
+       "size": 0.7,
+       "c": "#e8dcc2"
+      }
+     ],
+     [
+      "house",
+      1.8,
+      -1,
+      {
+       "y": 7.35,
+       "size": 0.7,
+       "c": "#d9583b"
+      }
+     ]
+    ],
+    "people": [],
+    "cam": {
+     "from": [
+      0,
+      9,
+      14
+     ],
+     "look": [
+      0,
+      8.2,
+      0
+     ],
+     "to": [
+      0,
+      5,
+      17
+     ],
+     "look2": [
+      0,
+      4.6,
+      0
+     ]
+    },
+    "sky": "#b9bfc4",
+    "ground": "#7d8468"
+   }
+  },
+  {
+   "say": "And it's been burning since nineteen sixty-two.",
+   "paper": {
+    "type": "counter",
+    "from": 2026,
+    "to": 1962,
+    "label": "ON FIRE SINCE",
+    "plain": 1,
+    "note": "and still going",
+    "bg": "#3a2018"
+   }
+  },
+  {
+   "say": "It probably started at the dump. The town burned the trash to clean it up for Memorial Day.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "dump",
+      0.5,
+      -1,
+      {
+       "fire": 1
+      }
+     ],
+     [
+      "smoke",
+      0.5,
+      -1.6,
+      {
+       "h": 8,
+       "c": "#8d8f94"
+      }
+     ]
+    ],
+    "people": [
+     [
+      -1.6,
+      1.6,
+      {
+       "seed": 61,
+       "act": "point",
+       "face": 140,
+       "hat": "#C8372D"
+      }
+     ],
+     [
+      1.45,
+      1.5,
+      {
+       "seed": 62,
+       "act": "idle",
+       "face": 200,
+       "hat": "#C8372D"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      3.2,
+      14
+     ],
+     "look": [
+      0,
+      2.2,
+      0
+     ],
+     "to": [
+      0,
+      2.8,
+      11.8
+     ]
+    }
+   }
+  },
+  {
+   "say": "But under the trash, there was an old coal mine.",
+   "town": {
+    "set": "dusk",
+    "props": [
+     [
+      "ember",
+      0,
+      0,
+      {
+       "grow": 1
+      }
+     ],
+     [
+      "dump",
+      0,
+      0.2,
+      {
+       "y": 7.3,
+       "fire": 1,
+       "size": 0.7
+      }
+     ]
+    ],
+    "people": [],
+    "cam": {
+     "from": [
+      0,
+      8.6,
+      14
+     ],
+     "look": [
+      0,
+      8,
+      0
+     ],
+     "to": [
+      0,
+      3.4,
+      14
+     ],
+     "look2": [
+      0,
+      2.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "say": "They tried to dig the fire out, more than once. It kept moving.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "pile",
+      -2,
+      -1.6,
+      {
+       "n": 40,
+       "c": "#5b4a3c"
+      }
+     ],
+     [
+      "pile",
+      2.2,
+      -3.4,
+      {
+       "n": 40,
+       "c": "#3c3532"
+      }
+     ],
+     [
+      "smoke",
+      0.2,
+      -2,
+      {
+       "w": 3,
+       "n": 16
+      }
+     ]
+    ],
+    "people": [
+     [
+      -1.1,
+      1.6,
+      {
+       "seed": 63,
+       "act": "stamp",
+       "hat": "#F2C230",
+       "face": 30
+      }
+     ],
+     [
+      1.1,
+      1.4,
+      {
+       "seed": 64,
+       "act": "stamp",
+       "hat": "#F2C230",
+       "face": -30
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.8,
+      12.5
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ],
+     "to": [
+      0,
+      2.6,
+      11
+     ]
+    },
+    "sky": "#b9bfc4",
+    "ground": "#7d8468"
+   }
+  },
+  {
+   "say": "Gas got into people's basements.",
+   "town": {
+    "set": "room",
+    "props": [
+     [
+      "wall",
+      0,
+      -3.4,
+      {
+       "c": "#8b8f8a"
+      }
+     ],
+     [
+      "books",
+      1.3,
+      -3,
+      {
+       "w": 2,
+       "rows": 2
+      }
+     ],
+     [
+      "smoke",
+      -1,
+      -1.2,
+      {
+       "h": 4,
+       "w": 2.4,
+       "c": "#c9d3a8",
+       "n": 18
+      }
+     ]
+    ],
+    "people": [
+     [
+      0.5,
+      1.2,
+      {
+       "look": "inspector",
+       "act": "shock"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.5,
+      11
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ],
+     "to": [
+      0,
+      2.3,
+      9.4
+     ]
+    },
+    "ground": "#6d706c"
+   }
+  },
+  {
+   "say": "So the government paid people to leave. More than a thousand people did.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "road",
+      0,
+      0,
+      {}
+     ],
+     [
+      "house",
+      -4.2,
+      -8,
+      {
+       "glow": 0
+      }
+     ],
+     [
+      "house",
+      4.2,
+      -8,
+      {
+       "glow": 0
+      }
+     ],
+     [
+      "car",
+      0,
+      3,
+      {
+       "move": [
+        0,
+        -26
+       ],
+       "face": 180,
+       "seed": 2
+      }
+     ],
+     [
+      "car",
+      0,
+      9,
+      {
+       "move": [
+        0,
+        -24
+       ],
+       "face": 180,
+       "c": "#e0a23b"
+      }
+     ],
+     [
+      "smoke",
+      3.2,
+      -4,
+      {}
+     ]
+    ],
+    "people": [
+     [
+      -2.1,
+      2.4,
+      {
+       "look": "inspector",
+       "act": "wave",
+       "face": 140
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      3.8,
+      15
+     ],
+     "look": [
+      0,
+      1.9,
+      -4
+     ]
+    },
+    "sky": "#b9bfc4",
+    "ground": "#7d8468"
+   }
+  },
+  {
+   "say": "Even the zip code got cancelled.",
+   "paper": {
+    "type": "doc",
+    "title": "ZIP CODE",
+    "lines": [
+     "Town: Centralia",
+     "State: PA",
+     "ZIP: 17927"
+    ],
+    "mark": 2,
+    "gap": 170,
+    "stamp": "CANCELLED",
+    "bg": "#4a4038"
+   }
+  },
+  {
+   "say": "This is a real place. Centralia, Pennsylvania.",
+   "paper": {
+    "type": "map",
+    "center": [
+     [
+      -84,
+      40
+     ],
+     [
+      -76.6,
+      40.4
+     ]
+    ],
+    "zoom": [
+     1100,
+     4200
+    ],
+    "pins": [
+     [
+      -76.34,
+      40.8,
+      "CENTRALIA",
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "say": "But a few people said no. They won the right to stay for life.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "house",
+      0,
+      -3,
+      {
+       "c": "#e8dcc2",
+       "w": 4.2,
+       "glow": 0.9
+      }
+     ],
+     [
+      "smoke",
+      -3,
+      -6,
+      {}
+     ],
+     [
+      "smoke",
+      3.2,
+      -7,
+      {}
+     ]
+    ],
+    "people": [
+     [
+      0.9,
+      1.5,
+      {
+       "look": "elder",
+       "act": "idle"
+      }
+     ],
+     [
+      -0.9,
+      1.2,
+      {
+       "seed": 71,
+       "act": "idle"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.5,
+      12.5
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ],
+     "to": [
+      0,
+      2.4,
+      11
+     ]
+    },
+    "sky": "#b9bfc4",
+    "ground": "#7d8468"
+   }
+  },
+  {
+   "say": "In nineteen eighty, about a thousand people lived here. In twenty twenty, five.",
+   "paper": {
+    "type": "score",
+    "a": "1980",
+    "av": 1017,
+    "b": "2020",
+    "bv": 5,
+    "bg": "#3a2018"
+   }
+  },
+  {
+   "say": "People always ask why they stayed. I think it's simple. It was home before it was on fire.",
+   "town": {
+    "set": "dusk",
+    "props": [
+     [
+      "house",
+      0,
+      -4,
+      {
+       "c": "#e8dcc2",
+       "w": 4.2,
+       "glow": 1.3
+      }
+     ],
+     [
+      "smoke",
+      3,
+      -8,
+      {}
+     ]
+    ],
+    "people": [
+     [
+      -1,
+      2.4,
+      {
+       "look": "inspector",
+       "act": "talk"
+      }
+     ],
+     [
+      1,
+      2,
+      {
+       "look": "elder",
+       "act": "idle"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.4,
+      12.6
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ],
+     "to": [
+      0,
+      2.3,
+      11.4
+     ]
+    }
+   }
+  },
+  {
+   "say": "And the coal could burn for another century. Maybe two.",
+   "town": {
+    "set": "night",
+    "props": [
+     [
+      "ember",
+      0,
+      0,
+      {
+       "top": "#39465f"
+      }
+     ],
+     [
+      "house",
+      0,
+      -1,
+      {
+       "y": 7.35,
+       "size": 0.8,
+       "c": "#e8dcc2",
+       "glow": 1.2
+      }
+     ]
+    ],
+    "people": [],
+    "cam": {
+     "from": [
+      0,
+      4.6,
+      15
+     ],
+     "look": [
+      0,
+      4.4,
+      0
+     ],
+     "to": [
+      0,
+      6.6,
+      19
+     ],
+     "look2": [
+      0,
+      6,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "say": "So in this town, the ground is still on fire.",
+   "town": {
+    "set": "night",
+    "props": [
+     [
+      "crack",
+      0,
+      4,
+      {}
+     ],
+     [
+      "smoke",
+      -1.6,
+      -1,
+      {
+       "c": "#8f98ab"
+      }
+     ],
+     [
+      "smoke",
+      1.8,
+      -4,
+      {
+       "c": "#8f98ab"
+      }
+     ],
+     [
+      "house",
+      0,
+      -12,
+      {
+       "c": "#c9c3b4",
+       "glow": 1.2
+      }
+     ]
+    ],
+    "people": [
+     [
+      1.4,
+      1.6,
+      {
+       "look": "inspector",
+       "act": "wave"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      3,
+      11.6
+     ],
+     "look": [
+      0,
+      2,
+      0
+     ],
+     "to": [
+      0,
+      3.6,
+      14
+     ]
+    }
+   }
+  }
+ ],
+ "build": 1
+}

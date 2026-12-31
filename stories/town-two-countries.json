@@ -1,0 +1,1066 @@
+{
+ "title": "In this town, your front door picks your country (real place)",
+ "caption": "Which side would you put the door on? #inthistown #geography #truestory",
+ "series": "In this town, but real",
+ "trend": "In this town",
+ "voice": {
+  "am_puck": 70,
+  "am_michael": 30
+ },
+ "mood": "town",
+ "speed": 1.04,
+ "accent": "#7FD6FF",
+ "font": "Archivo Black",
+ "min_seconds": 61,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Baarle-Hertog",
+  "https://www.brusselstimes.com/news/magazine/59439/belgiums-lost-town-of-baarle-hertog/",
+  "https://www.brusselstimes.com/1987760/hidden-belgium-the-house-with-a-border-running-through-the-front-door",
+  "https://uk.news.yahoo.com/europe-miniature-welcome-baarle-worlds-164055140.html",
+  "https://www.aol.com/articles/town-where-international-border-runs-193847848.html"
+ ],
+ "lines": [
+  {
+   "say": "In this town, your front door picks your country.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "border",
+      0,
+      5,
+      {
+       "n": 4
+      }
+     ],
+     [
+      "facade",
+      0,
+      -2,
+      {
+       "line": 1
+      }
+     ]
+    ],
+    "people": [
+     [
+      -1.3,
+      2.4,
+      {
+       "look": "inspector",
+       "act": "wave"
+      }
+     ],
+     [
+      1.4,
+      2.2,
+      {
+       "seed": 5,
+       "act": "wave"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      3,
+      16
+     ],
+     "look": [
+      0,
+      2.1,
+      0
+     ],
+     "to": [
+      0,
+      2.6,
+      13
+     ]
+    }
+   }
+  },
+  {
+   "say": "This house is in Belgium. The one next door is in the Netherlands.",
+   "town": [
+    {
+     "set": "day",
+     "props": [
+      [
+       "house",
+       0.6,
+       -3,
+       {
+        "c": "#e0a23b",
+        "w": 3.6
+       }
+      ],
+      [
+       "flagpole",
+       -2.4,
+       -0.6,
+       {
+        "kind": "be"
+       }
+      ]
+     ],
+     "people": [
+      [
+       0.4,
+       1.6,
+       {
+        "look": "inspector",
+        "act": "point",
+        "face": 165
+       }
+      ]
+     ],
+     "cam": {
+      "from": [
+       0,
+       2.7,
+       12.5
+      ],
+      "look": [
+       0,
+       2,
+       0
+      ]
+     }
+    },
+    {
+     "set": "day",
+     "props": [
+      [
+       "house",
+       0.6,
+       -3,
+       {
+        "c": "#4b86b4",
+        "w": 3.6
+       }
+      ],
+      [
+       "flagpole",
+       -2.4,
+       -0.6,
+       {
+        "kind": "nl"
+       }
+      ]
+     ],
+     "people": [
+      [
+       0.4,
+       1.6,
+       {
+        "look": "inspector",
+        "act": "point",
+        "face": 165
+       }
+      ]
+     ],
+     "cam": {
+      "from": [
+       0,
+       2.7,
+       12.5
+      ],
+      "look": [
+       0,
+       2,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "say": "And this one? The border goes straight through the door.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "border",
+      0,
+      5,
+      {
+       "n": 4
+      }
+     ],
+     [
+      "facade",
+      0,
+      -2,
+      {
+       "line": 1
+      }
+     ]
+    ],
+    "people": [
+     [
+      1.45,
+      0,
+      {
+       "look": "inspector",
+       "act": "shock",
+       "face": -20
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.6,
+      14
+     ],
+     "look": [
+      0,
+      2,
+      0
+     ],
+     "to": [
+      0,
+      2.1,
+      10.4
+     ],
+     "look2": [
+      0,
+      1.8,
+      -1
+     ]
+    }
+   }
+  },
+  {
+   "say": "So it has two house numbers. One for each country.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "facade",
+      0,
+      -2,
+      {
+       "line": 1,
+       "nums": [
+        "2",
+        "19"
+       ]
+      }
+     ]
+    ],
+    "people": [],
+    "cam": {
+     "from": [
+      0,
+      2.9,
+      8.5
+     ],
+     "look": [
+      0,
+      2.4,
+      -1
+     ],
+     "to": [
+      0,
+      2.9,
+      7.2
+     ]
+    }
+   }
+  },
+  {
+   "say": "The rule people use is simple. You live where your front door is.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "border",
+      0,
+      5,
+      {
+       "n": 4
+      }
+     ],
+     [
+      "facade",
+      0,
+      -3,
+      {
+       "door": 1.35,
+       "win": [
+        -1.7
+       ]
+      }
+     ],
+     [
+      "flagpole",
+      -2.5,
+      -2,
+      {
+       "kind": "be"
+      }
+     ]
+    ],
+    "people": [
+     [
+      -0.2,
+      1.6,
+      {
+       "look": "inspector",
+       "act": "talk"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.5,
+      12.5
+     ],
+     "look": [
+      0,
+      2,
+      0
+     ],
+     "to": [
+      0,
+      2.4,
+      11
+     ]
+    }
+   }
+  },
+  {
+   "say": "The story goes that one woman got counted as Dutch. She was Belgian.",
+   "town": {
+    "set": "room",
+    "props": [
+     [
+      "wall",
+      0,
+      -3.4,
+      {}
+     ],
+     [
+      "desk",
+      0,
+      0,
+      {}
+     ],
+     [
+      "sign",
+      0.2,
+      -3,
+      {
+       "text": "YOU ARE|DUTCH",
+       "w": 2.8,
+       "h": 1.6,
+       "y": 4.6,
+       "bg": "#F2C230"
+      }
+     ]
+    ],
+    "people": [
+     [
+      0,
+      -1.1,
+      {
+       "seed": 33,
+       "act": "stamp"
+      }
+     ],
+     [
+      -1.35,
+      1.3,
+      {
+       "look": "elder",
+       "act": "shock",
+       "face": 55
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.8,
+      12.6
+     ],
+     "look": [
+      0,
+      2.3,
+      0
+     ],
+     "to": [
+      0,
+      2.7,
+      11.6
+     ]
+    }
+   }
+  },
+  {
+   "say": "So she moved the door.",
+   "pause": 0.5,
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "facade",
+      0,
+      -2,
+      {
+       "door": 1.35,
+       "doorTo": -1.35,
+       "win": []
+      }
+     ]
+    ],
+    "people": [
+     [
+      0.95,
+      1.8,
+      {
+       "look": "elder",
+       "act": "wave"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.7,
+      13
+     ],
+     "look": [
+      -0.1,
+      2,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "say": "Restaurants did it with dinner. The Dutch side had to close earlier.",
+   "town": {
+    "set": "room",
+    "props": [
+     [
+      "floor",
+      0,
+      0,
+      {}
+     ],
+     [
+      "wall",
+      0,
+      -3.6,
+      {
+       "c": "#d8c3a0"
+      }
+     ],
+     [
+      "sign",
+      1.1,
+      -3,
+      {
+       "text": "CLOSED",
+       "w": 2,
+       "h": 0.9,
+       "y": 4.2,
+       "bg": "#C8372D",
+       "fg": "#F3EEE2"
+      }
+     ],
+     [
+      "sign",
+      -1.2,
+      -3,
+      {
+       "text": "OPEN",
+       "w": 2,
+       "h": 0.9,
+       "y": 4.2,
+       "bg": "#3d8b5f",
+       "fg": "#F3EEE2"
+      }
+     ],
+     [
+      "table",
+      1.2,
+      0.8,
+      {}
+     ]
+    ],
+    "people": [
+     [
+      1.2,
+      -0.4,
+      {
+       "seed": 7,
+       "act": "talk"
+      }
+     ],
+     [
+      -1.2,
+      -0.6,
+      {
+       "seed": 11,
+       "act": "idle"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      3,
+      13
+     ],
+     "look": [
+      0,
+      2.2,
+      0
+     ],
+     "to": [
+      0,
+      2.8,
+      12
+     ]
+    }
+   }
+  },
+  {
+   "say": "So they moved you to a Belgian table. Same dinner. New country.",
+   "town": {
+    "set": "room",
+    "props": [
+     [
+      "floor",
+      0,
+      0,
+      {}
+     ],
+     [
+      "wall",
+      0,
+      -3.6,
+      {
+       "c": "#d8c3a0"
+      }
+     ],
+     [
+      "sign",
+      1.1,
+      -3,
+      {
+       "text": "CLOSED",
+       "w": 2,
+       "h": 0.9,
+       "y": 4.2,
+       "bg": "#C8372D",
+       "fg": "#F3EEE2"
+      }
+     ],
+     [
+      "sign",
+      -1.2,
+      -3,
+      {
+       "text": "OPEN",
+       "w": 2,
+       "h": 0.9,
+       "y": 4.2,
+       "bg": "#3d8b5f",
+       "fg": "#F3EEE2"
+      }
+     ],
+     [
+      "table",
+      1.2,
+      0.8,
+      {
+       "move": [
+        -2.4,
+        0
+       ]
+      }
+     ]
+    ],
+    "people": [
+     [
+      1.2,
+      -0.4,
+      {
+       "seed": 7,
+       "act": "walk",
+       "to": [
+        -1.2,
+        -0.4
+       ]
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      3,
+      13
+     ],
+     "look": [
+      0,
+      2.2,
+      0
+     ],
+     "to": [
+      0,
+      2.8,
+      12
+     ]
+    }
+   }
+  },
+  {
+   "say": "There are twenty-two pieces of Belgium in here, inside the Netherlands.",
+   "paper": {
+    "type": "counter",
+    "to": 22,
+    "label": "PIECES OF BELGIUM",
+    "note": "inside the Netherlands",
+    "color": "#C8372D",
+    "bg": "#2b4a5e"
+   }
+  },
+  {
+   "say": "And inside those pieces, there are pieces of the Netherlands.",
+   "paper": {
+    "type": "doc",
+    "title": "WHERE AM I?",
+    "lines": [
+     "In the Netherlands,",
+     "in a bit of Belgium,",
+     "in a smaller bit",
+     "of the Netherlands."
+    ],
+    "mark": 3,
+    "gap": 140,
+    "stamp": "LOST",
+    "bg": "#2b4a5e"
+   }
+  },
+  {
+   "say": "They have two town halls. Two police forces. One very confused me.",
+   "town": [
+    {
+     "set": "day",
+     "props": [
+      [
+       "facade",
+       -2.6,
+       -6,
+       {
+        "a": "#e8dcc2",
+        "b": "#e8dcc2",
+        "size": 0.62
+       }
+      ],
+      [
+       "facade",
+       2.0,
+       -6,
+       {
+        "a": "#b85c46",
+        "b": "#b85c46",
+        "size": 0.62
+       }
+      ],
+      [
+       "sign",
+       -1.5,
+       -1.6,
+       {
+        "text": "TOWN HALL",
+        "w": 2.1,
+        "h": 0.8,
+        "y": 3.2
+       }
+      ],
+      [
+       "sign",
+       1.3,
+       -1.6,
+       {
+        "text": "TOWN HALL",
+        "w": 2.1,
+        "h": 0.8,
+        "y": 3.2,
+        "bg": "#F2C230"
+       }
+      ]
+     ],
+     "people": [],
+     "cam": {
+      "from": [
+       0,
+       2.8,
+       14
+      ],
+      "look": [
+       0,
+       2.2,
+       -2
+      ]
+     }
+    },
+    {
+     "set": "day",
+     "props": [
+      [
+       "border",
+       0,
+       6,
+       {
+        "n": 8
+       }
+      ]
+     ],
+     "people": [
+      [
+       -1.5,
+       1.4,
+       {
+        "seed": 41,
+        "act": "point",
+        "coat": "#28324a",
+        "hat": "#28324a",
+        "face": 40
+       }
+      ],
+      [
+       1.5,
+       1.4,
+       {
+        "seed": 42,
+        "act": "point",
+        "coat": "#2f6fb3",
+        "hat": "#2f6fb3",
+        "face": -40
+       }
+      ],
+      [
+       0,
+       0.4,
+       {
+        "look": "inspector",
+        "act": "panic"
+       }
+      ]
+     ],
+     "cam": {
+      "from": [
+       0,
+       2.6,
+       13
+      ],
+      "look": [
+       0,
+       1.8,
+       0
+      ],
+      "to": [
+       0,
+       2.4,
+       11.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "say": "This is a real place. It's called Baarle.",
+   "speak": "This is a real place. It's called Barluh.",
+   "paper": {
+    "type": "map",
+    "center": [
+     [
+      6,
+      50
+     ],
+     [
+      4.93,
+      51.6
+     ]
+    ],
+    "zoom": [
+     1500,
+     6500
+    ],
+    "pins": [
+     [
+      4.93,
+      51.45,
+      "BAARLE",
+      0.3
+     ]
+    ]
+   }
+  },
+  {
+   "say": "In eleven ninety-eight, a duke gave a lord some land. Not all of it. Just bits.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "mountains",
+      0,
+      -46,
+      {
+       "bare": 1,
+       "c": "#6f9a62"
+      }
+     ],
+     [
+      "tree",
+      -3.4,
+      -5,
+      {}
+     ],
+     [
+      "tree",
+      3.4,
+      -6,
+      {}
+     ]
+    ],
+    "people": [
+     [
+      -1.1,
+      1.6,
+      {
+       "seed": 51,
+       "act": "point",
+       "coat": "#8a2f4a",
+       "hat": "#F2C230",
+       "face": 35
+      }
+     ],
+     [
+      1.2,
+      1.4,
+      {
+       "seed": 52,
+       "act": "idle",
+       "coat": "#3d5f8b",
+       "hat": "#7b828c",
+       "face": -35
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.5,
+      12
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ],
+     "to": [
+      0,
+      2.4,
+      10.6
+     ]
+    }
+   }
+  },
+  {
+   "say": "The last piece wasn't settled until nineteen ninety-five.",
+   "paper": {
+    "type": "counter",
+    "from": 1198,
+    "to": 1995,
+    "label": "STILL SORTING IT OUT",
+    "plain": 1,
+    "note": "started in 1198",
+    "bg": "#4a3a5e"
+   }
+  },
+  {
+   "say": "And nobody built a wall. They put white crosses on the ground.",
+   "town": {
+    "set": "day",
+    "props": [
+     [
+      "border",
+      0,
+      7,
+      {
+       "n": 22,
+       "letters": 1,
+       "lz": -4
+      }
+     ],
+     [
+      "house",
+      -5,
+      -8,
+      {
+       "c": "#e0a23b"
+      }
+     ],
+     [
+      "house",
+      5,
+      -8,
+      {
+       "c": "#4b86b4"
+      }
+     ]
+    ],
+    "people": [
+     [
+      -0.9,
+      -0.5,
+      {
+       "look": "inspector",
+       "act": "walk",
+       "to": [
+        0.9,
+        -0.5
+       ]
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      5.4,
+      13
+     ],
+     "look": [
+      0,
+      1,
+      0
+     ],
+     "to": [
+      0,
+      4.2,
+      11
+     ]
+    }
+   }
+  },
+  {
+   "say": "Most borders tell you to stop. This one just asks where you put the door.",
+   "town": {
+    "set": "dusk",
+    "props": [
+     [
+      "border",
+      0,
+      5,
+      {
+       "n": 4
+      }
+     ],
+     [
+      "facade",
+      0,
+      -4,
+      {
+       "line": 1
+      }
+     ]
+    ],
+    "people": [
+     [
+      0,
+      1.9,
+      {
+       "look": "inspector",
+       "act": "shrug"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.3,
+      9.6
+     ],
+     "look": [
+      0,
+      1.9,
+      1
+     ],
+     "to": [
+      0,
+      3,
+      14
+     ]
+    }
+   }
+  },
+  {
+   "say": "Because in this town, your front door picks your country.",
+   "town": {
+    "set": "night",
+    "props": [
+     [
+      "border",
+      0,
+      5,
+      {
+       "n": 4
+      }
+     ],
+     [
+      "facade",
+      0,
+      -2,
+      {
+       "line": 1
+      }
+     ]
+    ],
+    "people": [
+     [
+      -1.3,
+      2.4,
+      {
+       "look": "inspector",
+       "act": "wave"
+      }
+     ],
+     [
+      1.4,
+      2.2,
+      {
+       "seed": 5,
+       "act": "wave"
+      }
+     ]
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.6,
+      13
+     ],
+     "look": [
+      0,
+      2.1,
+      0
+     ],
+     "to": [
+      0,
+      3,
+      16
+     ]
+    }
+   }
+  }
+ ],
+ "build": 1
+}

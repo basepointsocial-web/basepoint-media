@@ -85,9 +85,9 @@
   },
   {
    "say": "So they tried an ambush. The gun jammed. The birds walked off.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/224944.mp4",
-   "from": 3,
-   "focus": 0.5
+   "url": "https://storage.orshot.com/stock/pixabay/video/312723.mp4",
+   "from": 0.5,
+   "focus": 0.2
   },
   {
    "say": "After a week, they had fired twenty-five hundred bullets, and hit maybe two hundred birds.",
@@ -147,5 +147,5 @@
    "focus": 0.5
   }
  ],
- "build": 6
+ "build": 7
 }

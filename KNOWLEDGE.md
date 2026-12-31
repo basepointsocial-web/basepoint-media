@@ -12,7 +12,7 @@
 | Question | How | Result |
 |---|---|---|
 | 3D "In this town" or stock-and-paper Loophole Files? | Alternate both in the first month | not started |
-| Under or over a minute? | Town videos are short and Loophole videos long, so this is mixed with the one above. Make one long town video to separate them | not started |
+| Under or over a minute? | Town videos are short and Loophole videos long, so this is mixed with the one above. The long town video is town-two-countries (61 s) | not started |
 
 ## Strong hooks and failed ideas
 Nothing measured yet.
