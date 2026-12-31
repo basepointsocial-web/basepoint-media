@@ -25,7 +25,7 @@
 |---|---|---|
 | 1 | town-underground, 42 s, checked: In this town, home is a hole in the ground (Coober Pedy) | In this town |
 | 2 | The vacuum company that gave away flights (Hoover) | Loophole Files |
-| 3 | town-on-fire, made: In this town, the ground is on fire (Centralia) | In this town |
+| 3 | town-on-fire, 48 s, checked: In this town, the ground is on fire (Centralia) | In this town |
 | 4 | The pudding cups that bought a million air miles | Loophole Files |
 | 5 | town-two-countries, 61 s, checked: In this town, your front door picks your country (Baarle) | In this town |
 | 6 | The man who sold the Eiffel Tower | Loophole Files |
