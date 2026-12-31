@@ -3,6 +3,8 @@
 ## Trends
 - 2026-12-29: "In this town" stories (one strange town rule, blocky 3D, big captions, twist) started on YouTube Shorts in late September 2026 and took off on TikTok after November 13. The best-known version is fading; some new variations were still marked fresh on December 24. Post ours early. Sources: virlo.ai/trends/2026-12, atlascloud.ai/blog/tips/huss-huss-huss
 - 2026-12-29: narrated AI stories had the weakest median TikTok views in one tool maker's data, stick-figure explainers the best. A look of our own matters. Source: faceless.so/research/faceless-shorts-benchmark
+- 2026-12-31: The best-known "In this town" version is second on one tracker (1,860 videos) but marked fading. Real places stay our angle; if results are weak, change the opening. Source: virlo.ai/trends/2026-12 (as of Dec 28)
+- 2026-12-31: In a small one-week sample (Dec 21), #storytime led TikTok's viral tags by views, while Shorts leaned to babies and pets. Story videos may start faster on TikTok than on Shorts. Holiday week, so treat with care. Source: dev.to/scrollsonar
 
 ## Rules checked
 - 2026-12-29: YouTube won't pay for templated or repetitive videos; original scripts and a point of view are fine. AI label on. The entry bar for new channels doubles on 2027-02-01.
@@ -16,3 +18,4 @@
 
 ## Strong hooks and failed ideas
 Nothing measured yet.
+- 2026-12-31, voice: never put a small number right after a year. "In twenty twenty, five" was heard as 2025. Put words between them.

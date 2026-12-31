@@ -605,7 +605,7 @@
    }
   },
   {
-   "say": "In nineteen eighty, about a thousand people lived here. In twenty twenty, five.",
+   "say": "In nineteen eighty, about a thousand people lived here. By twenty twenty? Just five people.",
    "paper": {
     "type": "score",
     "a": "1980",
@@ -791,5 +791,5 @@
    }
   }
  ],
- "build": 1
+ "build": 2
 }
