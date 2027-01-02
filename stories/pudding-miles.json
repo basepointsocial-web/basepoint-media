@@ -64,13 +64,13 @@
    "focus": 0.45
   },
   {
-   "say": "Each bar code was worth about a dollar in flights. So what's the cheapest thing that has one?",
+   "say": "Each bar code was worth about a dollar in flights. So what was the cheapest thing to buy?",
    "url": "https://storage.orshot.com/stock/pixabay/video/47601.mp4",
    "from": 4,
    "focus": 0.5
   },
   {
-   "say": "Frozen meals were two dollars. Soup was ninety cents. Then he found the pudding.",
+   "say": "Dinners from the freezer cost two dollars. Soup was ninety cents. Then he found the pudding.",
    "paper": {
     "type": "doc",
     "title": "SHOPPING LIST",
@@ -110,20 +110,22 @@
   },
   {
    "say": "So he called the Salvation Army. They peeled the bar codes, and kept the pudding.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/141042.mp4",
-   "from": 1,
-   "focus": 0.5
+   "paper": {
+    "type": "versus",
+    "a": "CHARITY GETS",
+    "a2": "the pudding",
+    "b": "HE GETS",
+    "b2": "the bar codes",
+    "mid": "&",
+    "bg": "#234a3c"
+   }
   },
   {
    "say": "He spent about three thousand dollars. He got one and a quarter million miles.",
-   "paper": {
-    "type": "counter",
-    "to": 1250000,
-    "label": "AIR MILES",
-    "note": "for about $3,140",
-    "color": "#2f6fb3",
-    "stamp": "BOARDING"
-   }
+   "url": "https://storage.orshot.com/stock/pixabay/video/142647.mp4",
+   "focus": 0.6,
+   "big": "1.25M MILES",
+   "from": 3
   },
   {
    "say": "Enough for thirty-one round trips to Europe.",
@@ -131,17 +133,17 @@
     "type": "map",
     "center": [
      [
-      -112,
-      42
+      -60,
+      48
      ],
      [
-      -20,
-      50
+      -60,
+      48
      ]
     ],
     "zoom": [
-     620,
-     520
+     380,
+     390
     ],
     "route": [
      [
@@ -194,5 +196,5 @@
    "focus": 0.3
   }
  ],
- "build": 1
+ "build": 2
 }

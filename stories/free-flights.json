@@ -114,9 +114,15 @@
   },
   {
    "say": "Every extra sale made things worse.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/5628.mp4",
-   "from": 2,
-   "focus": 0.75
+   "paper": {
+    "type": "versus",
+    "a": "SALES",
+    "a2": "going up",
+    "b": "LOSSES",
+    "b2": "also going up",
+    "mid": "&",
+    "bg": "#5b2f2a"
+   }
   },
   {
    "say": "Lots of people never got their flights. Some took Hoover to court.",
@@ -156,9 +162,9 @@
   },
   {
    "say": "If your plan needs customers to give up, that's not a plan. That's a bet.",
-   "url": "https://storage.orshot.com/stock/pixabay/video/160.mp4",
-   "from": 1,
-   "focus": 0.3
+   "url": "https://storage.orshot.com/stock/pixabay/video/134791.mp4",
+   "from": 0.5,
+   "focus": 0.45
   },
   {
    "say": "And Hoover bet the company on one vacuum, and two flights to America.",
@@ -167,5 +173,5 @@
    "focus": 0.4
   }
  ],
- "build": 1
+ "build": 2
 }
