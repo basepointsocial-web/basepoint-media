@@ -70,7 +70,7 @@
    "focus": 0.5
   },
   {
-   "say": "Dinners from the freezer cost two dollars. Soup was ninety cents. Then he found the pudding.",
+   "say": "A frozen meal was two dollars. Soup was ninety cents. Then he found the pudding.",
    "paper": {
     "type": "doc",
     "title": "SHOPPING LIST",
@@ -196,5 +196,5 @@
    "focus": 0.3
   }
  ],
- "build": 2
+ "build": 3
 }

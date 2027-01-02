@@ -23,3 +23,5 @@
 ## Strong hooks and failed ideas
 Nothing measured yet.
 - 2026-12-31, voice: never put a small number right after a year. "In twenty twenty, five" was heard as 2025. Put words between them.
+- 2027-01-02, voice: a line that starts with "Dinners" or "Frozen" right after another line was misheard. Start the line with "A".
+- 2027-01-02, pictures: the stock site's thumbnails can mislead (one clip was almost black, one only showed grass). Check the contact sheet, or use a paper graphic instead.

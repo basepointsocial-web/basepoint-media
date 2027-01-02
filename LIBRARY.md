@@ -19,17 +19,17 @@
 
 ## February 2027 (ideas unless marked made)
 
-`made` = built but not passed yet, do not schedule. `checked` = report, voice check and pictures all fine (2026-12-31).
+`made` = built but not passed yet, do not schedule. `checked` = report, voice check and pictures all fine (2026-12-31; slots 2, 4 and 9 on 2027-01-02). Titles and captions are in each story file.
 
 | Slot | Video | Series |
 |---|---|---|
 | 1 | town-underground, 42 s, checked: In this town, home is a hole in the ground (Coober Pedy) | In this town |
-| 2 | The vacuum company that gave away flights (Hoover) | Loophole Files |
+| 2 | free-flights, 68 s, checked: A vacuum company gave away free flights. It went badly. (Hoover) | Loophole Files |
 | 3 | town-on-fire, 48 s, checked: In this town, the ground is on fire (Centralia) | In this town |
-| 4 | The pudding cups that bought a million air miles | Loophole Files |
+| 4 | pudding-miles, 72 s, made: He bought 12,000 puddings to fly for free | Loophole Files |
 | 5 | town-two-countries, 61 s, checked: In this town, your front door picks your country (Baarle) | In this town |
 | 6 | The man who sold the Eiffel Tower | Loophole Files |
 | 7 | In this town, there are no roads (Giethoorn, Netherlands) | In this town |
 | 8 | The rigged fast food prize game | Loophole Files |
-| 9 | In this town, the mail still comes by mule (Supai, Arizona) | In this town |
+| 9 | town-mule-mail, 45 s, checked: In this town, the mail comes by mule (Supai, Arizona) | In this town |
 | 10 | The salad oil tanks full of water | Loophole Files |
