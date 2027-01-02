@@ -26,7 +26,7 @@
 | 1 | town-underground, 42 s, checked: In this town, home is a hole in the ground (Coober Pedy) | In this town |
 | 2 | free-flights, 68 s, checked: A vacuum company gave away free flights. It went badly. (Hoover) | Loophole Files |
 | 3 | town-on-fire, 48 s, checked: In this town, the ground is on fire (Centralia) | In this town |
-| 4 | pudding-miles, 72 s, made: He bought 12,000 puddings to fly for free | Loophole Files |
+| 4 | pudding-miles, 71 s, checked: He bought 12,000 puddings to fly for free | Loophole Files |
 | 5 | town-two-countries, 61 s, checked: In this town, your front door picks your country (Baarle) | In this town |
 | 6 | The man who sold the Eiffel Tower | Loophole Files |
 | 7 | In this town, there are no roads (Giethoorn, Netherlands) | In this town |
