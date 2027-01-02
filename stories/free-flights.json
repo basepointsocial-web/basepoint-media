@@ -1,0 +1,171 @@
+{
+ "title": "A vacuum company gave away free flights. It went badly.",
+ "caption": "Would you have bought the vacuum? #truestory #business #history",
+ "series": "The Loophole Files",
+ "voice": {
+  "am_michael": 65,
+  "am_fenrir": 35
+ },
+ "speed": 1.08,
+ "accent": "#FF8A5C",
+ "font": "Archivo Black",
+ "mood": "case",
+ "min_seconds": 61,
+ "trend": "Evergreen. Told as a deal that gets worse line by line",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hoover_free_flights_promotion",
+  "https://thehustle.co/the-worst-sales-promotion-in-history",
+  "https://www.marketingweek.com/hoover-fails-to-shake-off-free-flights-horror/",
+  "https://chiefmarketer.com/a-bloody-dust-up"
+ ],
+ "lines": [
+  {
+   "say": "Buy one vacuum cleaner, get two flights to America. This was a real deal.",
+   "paper": {
+    "type": "versus",
+    "a": "1 VACUUM",
+    "a2": "yours to keep",
+    "b": "2 FLIGHTS",
+    "b2": "to America, free",
+    "mid": "=",
+    "bg": "#5b2f2a"
+   }
+  },
+  {
+   "say": "It's Britain, nineteen ninety-two. People aren't spending.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/143808.mp4",
+   "from": 2,
+   "focus": 0.37
+  },
+  {
+   "say": "And Hoover has too many vacuums sitting in warehouses.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/267358.mp4",
+   "from": 1,
+   "focus": 0.3
+  },
+  {
+   "say": "So it makes an offer. Spend a hundred pounds on anything we make, and we'll fly two people to the States.",
+   "paper": {
+    "type": "doc",
+    "title": "THE OFFER",
+    "lines": [
+     "Spend: £100",
+     "Get: 2 return flights",
+     "To: New York",
+     "    or Orlando"
+    ],
+    "mark": 1,
+    "gap": 150,
+    "bg": "#5b2f2a"
+   }
+  },
+  {
+   "say": "Those tickets were worth about six hundred pounds.",
+   "paper": {
+    "type": "counter",
+    "from": 100,
+    "to": 600,
+    "pre": "£",
+    "label": "WHAT YOU GET BACK",
+    "note": "for spending £100",
+    "stamp": "WAIT"
+   }
+  },
+  {
+   "say": "A risk expert looked at the plan. He said it made no logical sense, and wouldn't cover it.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/215751.mp4",
+   "from": 2,
+   "focus": 0.22
+  },
+  {
+   "say": "It only worked if most people gave up on the paperwork.",
+   "paper": {
+    "type": "doc",
+    "title": "HOW TO CLAIM",
+    "lines": [
+     "Mail the receipt",
+     "Mail a second form",
+     "Pick 3 trips",
+     "Wait for a yes"
+    ],
+    "mark": 3,
+    "gap": 150,
+    "stamp": "GOOD LUCK",
+    "bg": "#3d3a52"
+   }
+  },
+  {
+   "say": "Hoover expected fifty thousand people. Around three hundred thousand applied.",
+   "paper": {
+    "type": "score",
+    "a": "EXPECTED",
+    "av": 50000,
+    "b": "APPLIED",
+    "bv": 300000,
+    "stamp": "UH OH",
+    "bg": "#5b2f2a"
+   }
+  },
+  {
+   "say": "Shops ran out. Factories worked seven days a week to make more.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/8686.mp4",
+   "from": 1,
+   "focus": 0.3
+  },
+  {
+   "say": "Every extra sale made things worse.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/5628.mp4",
+   "from": 2,
+   "focus": 0.75
+  },
+  {
+   "say": "Lots of people never got their flights. Some took Hoover to court.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/130645.mp4",
+   "from": 2,
+   "focus": 0.62
+  },
+  {
+   "say": "But about two hundred and twenty thousand people really did fly.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/180279.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "The bill came to around forty-eight million pounds.",
+   "paper": {
+    "type": "counter",
+    "to": 48000000,
+    "pre": "£",
+    "label": "THE BILL",
+    "note": "for free flights",
+    "color": "#C8372D",
+    "stamp": "PAID"
+   }
+  },
+  {
+   "say": "Three bosses lost their jobs. Then the European business was sold.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/87146.mp4",
+   "from": 0.3,
+   "focus": 0.35
+  },
+  {
+   "say": "Here's what gets me. It wasn't a scam. The offer was real, and that was the problem.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/21437.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "If your plan needs customers to give up, that's not a plan. That's a bet.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/160.mp4",
+   "from": 1,
+   "focus": 0.3
+  },
+  {
+   "say": "And Hoover bet the company on one vacuum, and two flights to America.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/10782.mp4",
+   "from": 1,
+   "focus": 0.4
+  }
+ ],
+ "build": 1
+}

@@ -1,0 +1,198 @@
+{
+ "title": "He bought 12,000 puddings to fly for free",
+ "caption": "What would you do with the pudding? #truestory #travel #lifehack",
+ "series": "The Loophole Files",
+ "voice": {
+  "am_michael": 65,
+  "am_fenrir": 35
+ },
+ "speed": 1.1,
+ "accent": "#7BE0A3",
+ "font": "Anton",
+ "mood": "case",
+ "min_seconds": 61,
+ "trend": "Evergreen. Told as a plan, one problem at a time",
+ "sources": [
+  "https://en.wikipedia.org/wiki/David_Phillips_(entrepreneur)",
+  "https://www.snopes.com/fact-check/pudding-on-the-ritz/",
+  "https://ucdavis.edu/news/engineer-finds-sweet-travel-deal-cups-pudding"
+ ],
+ "lines": [
+  {
+   "say": "A man bought twelve thousand cups of pudding, because he wanted to fly.",
+   "paper": {
+    "type": "grid",
+    "label": "12,000 PUDDINGS",
+    "cols": 20,
+    "rows": 24,
+    "color": "#6b3f23",
+    "bg": "#234a3c"
+   }
+  },
+  {
+   "say": "It was nineteen ninety-nine. David Phillips was an engineer in California.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/50299.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "He was shopping for frozen food when an offer on the box caught his eye.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/31960.mp4",
+   "from": 3,
+   "focus": 0.5
+  },
+  {
+   "say": "Mail in ten bar codes, get five hundred air miles. Send them early, and the miles double.",
+   "paper": {
+    "type": "doc",
+    "title": "FREE AIR MILES",
+    "lines": [
+     "10 bar codes",
+     "= 500 miles",
+     "Send early:",
+     "= 1,000 miles"
+    ],
+    "mark": 3,
+    "gap": 150,
+    "bg": "#234a3c"
+   }
+  },
+  {
+   "say": "Most people would see a coupon. He saw a math problem.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/73144.mp4",
+   "from": 0.3,
+   "focus": 0.45
+  },
+  {
+   "say": "Each bar code was worth about a dollar in flights. So what's the cheapest thing that has one?",
+   "url": "https://storage.orshot.com/stock/pixabay/video/47601.mp4",
+   "from": 4,
+   "focus": 0.5
+  },
+  {
+   "say": "Frozen meals were two dollars. Soup was ninety cents. Then he found the pudding.",
+   "paper": {
+    "type": "doc",
+    "title": "SHOPPING LIST",
+    "lines": [
+     "Frozen meal  $2.00",
+     "Can of soup  $0.90",
+     "Pudding cup  $0.25"
+    ],
+    "mark": 2,
+    "gap": 175,
+    "stamp": "FOUND IT",
+    "bg": "#4a3324"
+   }
+  },
+  {
+   "say": "He drove to ten different stores, then ordered sixty more cases.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/50300.mp4",
+   "from": 1,
+   "focus": 0.55
+  },
+  {
+   "say": "He ended up with more than twelve thousand cups.",
+   "paper": {
+    "type": "counter",
+    "to": 12150,
+    "label": "CUPS OF PUDDING",
+    "note": "25 cents each",
+    "color": "#6b3f23",
+    "bg": "#234a3c"
+   }
+  },
+  {
+   "say": "One problem. Every label had to come off before the deadline.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/34478.mp4",
+   "from": 2,
+   "focus": 0.35
+  },
+  {
+   "say": "So he called the Salvation Army. They peeled the bar codes, and kept the pudding.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/141042.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "He spent about three thousand dollars. He got one and a quarter million miles.",
+   "paper": {
+    "type": "counter",
+    "to": 1250000,
+    "label": "AIR MILES",
+    "note": "for about $3,140",
+    "color": "#2f6fb3",
+    "stamp": "BOARDING"
+   }
+  },
+  {
+   "say": "Enough for thirty-one round trips to Europe.",
+   "paper": {
+    "type": "map",
+    "center": [
+     [
+      -112,
+      42
+     ],
+     [
+      -20,
+      50
+     ]
+    ],
+    "zoom": [
+     620,
+     520
+    ],
+    "route": [
+     [
+      -121.5,
+      38.6
+     ],
+     [
+      2.35,
+      48.85
+     ]
+    ],
+    "pins": [
+     [
+      -121.5,
+      38.6,
+      "HOME",
+      0.05
+     ],
+     [
+      2.35,
+      48.85,
+      "EUROPE",
+      0.7
+     ]
+    ]
+   }
+  },
+  {
+   "say": "And because he gave the food away, he got a tax break on top.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/80314.mp4",
+   "from": 1,
+   "focus": 0.75
+  },
+  {
+   "say": "What I like is that nobody got cheated. The company sent every mile.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/1735.mp4",
+   "from": 1,
+   "focus": 0.3
+  },
+  {
+   "say": "Small print is usually there to stop you. He read it like a map.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/163338.mp4",
+   "from": 1,
+   "focus": 0.5
+  },
+  {
+   "say": "So if you see a man buying twelve thousand cups of pudding, don't laugh. He's packing.",
+   "url": "https://storage.orshot.com/stock/pixabay/video/6522.mp4",
+   "from": 4,
+   "focus": 0.3
+  }
+ ],
+ "build": 1
+}
