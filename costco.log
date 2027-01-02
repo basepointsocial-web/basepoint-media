@@ -1,0 +1,10 @@
+[0;93m2026-12-29 18:03:50.859988064 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+1/4 Voice
+Downloading voice model (one time): kokoro-v1.0.onnx
+Downloading voice model (one time): voices-v1.0.bin
+    61.2 seconds
+2/4 Footage
+3/4 Cutting clips
+4/4 Captions and sound
+Problems: none
+Done: /home/runner/work/basepoint-media/basepoint-media/output/costco.mp4

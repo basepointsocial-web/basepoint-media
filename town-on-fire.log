@@ -1,0 +1,10 @@
+[0;93m2026-12-31 08:53:32.566526238 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+1/4 Voice
+    48.0 seconds  (under 61s: too short for TikTok Creator Rewards)
+2/4 Footage
+3/4 Drawing and cutting
+4/4 Captions and sound
+Problems: none
+Done: /home/runner/work/basepoint-media/basepoint-media/output/town-on-fire.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'video': 'town-on-fire.mp4', 'seconds': 48.0, 'megabytes': 10.9, 'problems': [], 'title': 'In this town, the ground is on fire (real place)', 'caption': 'Would you have stayed? #inthistown #pennsylvania #truestory', 'voice_match': 0.956, 'heard_differently': [['nineteen sixty two', '1962'], ['nineteen eighty', '1980'], ['twenty twenty', '2020']], 'loudness': -16.4}

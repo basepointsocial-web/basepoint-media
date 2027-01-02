@@ -1,0 +1,10 @@
+[0;93m2026-12-31 08:39:09.186207052 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+1/4 Voice
+    42.4 seconds  (under 61s: too short for TikTok Creator Rewards)
+2/4 Footage
+3/4 Drawing and cutting
+4/4 Captions and sound
+Problems: none
+Done: /home/runner/work/basepoint-media/basepoint-media/output/town-underground.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'video': 'town-underground.mp4', 'seconds': 42.4, 'megabytes': 8.0, 'problems': [], 'title': 'In this town, home is a hole in the ground (real place)', 'caption': 'Would you live down here? #inthistown #australia #truestory', 'voice_match': 0.938, 'heard_differently': [['a hundred and thirteen', '113'], ['seventy five', '75'], ['pedy', 'petey'], ['nineteen fifteen', '1915']], 'loudness': -16.5}

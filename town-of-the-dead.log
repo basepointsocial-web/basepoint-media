@@ -1,0 +1,10 @@
+[0;93m2026-12-30 06:52:15.608782542 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+1/4 Voice
+    45.4 seconds  (under 61s: too short for TikTok Creator Rewards)
+2/4 Footage
+3/4 Drawing and cutting
+4/4 Captions and sound
+Problems: none
+Done: /home/runner/work/basepoint-media/basepoint-media/output/town-of-the-dead.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'video': 'town-of-the-dead.mp4', 'seconds': 45.4, 'megabytes': 9.1, 'problems': [], 'title': 'In this town, almost everybody is dead (real place)', 'caption': 'The motto is real. #inthistown #california #truestory', 'voice_match': 0.912, 'heard_differently': [['fifteen hundred', '1 500'], ['a thousand', '1 000'], ['blame', 'blames'], ['a hundred and fifty thousand', '150 000'], ['ten dollars', '10'], ['a thousand', '1 000']], 'loudness': -16.4}

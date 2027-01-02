@@ -1,0 +1,10 @@
+[0;93m2027-01-02 09:01:06.211945272 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+1/4 Voice
+    67.7 seconds
+2/4 Footage
+3/4 Drawing and cutting
+4/4 Captions and sound
+Problems: none
+Done: /home/runner/work/basepoint-media/basepoint-media/output/free-flights.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'video': 'free-flights.mp4', 'seconds': 67.7, 'megabytes': 20.4, 'problems': [], 'title': 'A vacuum company gave away free flights. It went badly.', 'caption': 'Would you have bought the vacuum? #truestory #business #history', 'voice_match': 0.917, 'heard_differently': [['nineteen ninety two', 'in 1992'], ['six hundred', '600'], ['fifty thousand', '50 000'], ['three hundred thousand', '300 000'], ['two hundred and twenty thousand', '220 000'], ['forty eight', '48']], 'loudness': -16.4}

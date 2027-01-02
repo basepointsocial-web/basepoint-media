@@ -1,0 +1,10 @@
+[0;93m2026-12-30 06:52:20.398775335 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+1/4 Voice
+    40.7 seconds  (under 61s: too short for TikTok Creator Rewards)
+2/4 Footage
+3/4 Drawing and cutting
+4/4 Captions and sound
+Problems: none
+Done: /home/runner/work/basepoint-media/basepoint-media/output/town-one-person.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'video': 'town-one-person.mp4', 'seconds': 40.7, 'megabytes': 7.7, 'problems': [], 'title': 'In this town, everybody is the mayor (real place)', 'caption': 'Population: 1. Would you stay? #inthistown #nebraska #truestory', 'voice_match': 0.965, 'heard_differently': [['then', 'and'], ['two thousand four', '2004'], ['', 'and there were'], ['monowi', 'monowai']], 'loudness': -16.5}

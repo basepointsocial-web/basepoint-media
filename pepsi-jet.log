@@ -1,0 +1,8 @@
+1/4 Voice
+    61.4 seconds
+2/4 Footage
+3/4 Drawing and cutting
+4/4 Captions and sound
+Problems: none
+Done: /home/runner/work/basepoint-media/basepoint-media/output/pepsi-jet.mp4
+{'video': 'pepsi-jet.mp4', 'seconds': 61.4, 'megabytes': 21.4, 'problems': [], 'title': 'He tried to buy a fighter jet with Pepsi points', 'caption': 'Would you have sent the check? #truestory #history #business', 'voice_match': 0.942, 'heard_differently': [['nineties', '90s'], ['ten', '10'], ['twenty', '20'], ['dollars', ''], ['seven hundred thousand', '700 000'], ['his', 'the'], ['pepsis', 'pepsi'], ['seven hundred', '700']], 'loudness': -16.5}

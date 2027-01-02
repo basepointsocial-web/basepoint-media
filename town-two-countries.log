@@ -1,0 +1,9 @@
+1/4 Voice
+    61.3 seconds
+2/4 Footage
+3/4 Drawing and cutting
+4/4 Captions and sound
+Problems: none
+Done: /home/runner/work/basepoint-media/basepoint-media/output/town-two-countries.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'video': 'town-two-countries.mp4', 'seconds': 61.3, 'megabytes': 9.8, 'problems': [], 'title': 'In this town, your front door picks your country (real place)', 'caption': 'Which side would you put the door on? #inthistown #geography #truestory', 'voice_match': 0.955, 'heard_differently': [['twenty two', '22'], ['baarle', 'barla'], ['eleven ninety eight', '1198'], ['nineteen ninety five', '1995']], 'loudness': -16.4}
